@@ -16742,6 +16742,420 @@
      ]
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "searches": {
+    "I tried it for the first time": {
+     "returned": 50,
+     "new": 44,
+     "outliers": 4,
+     "examples": [
+      "We Tried Fogo de Chão for the First Time 🥩 (All You Can Eat Brazilian Steakhouse (5.3x)",
+      "We Took our Most British Friend to the Most American Places. (3.6x)",
+      "British Grandparents try Midwestern Comfort Food for the first time! (3.5x)"
+     ]
+    },
+    "what it's actually like to": {
+     "returned": 50,
+     "new": 38,
+     "outliers": 0,
+     "examples": []
+    },
+    "I spent a day as": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 1,
+     "examples": [
+      "SPEND THE DAY WITH US-Cheer/ Target haul/ Performance (18.0x)"
+     ]
+    },
+    "I tested every": {
+     "returned": 50,
+     "new": 43,
+     "outliers": 1,
+     "examples": [
+      "I Tested the Deadliest Weapons in the Bible (3.2x)"
+     ]
+    },
+    "the truth about my": {
+     "returned": 50,
+     "new": 43,
+     "outliers": 1,
+     "examples": [
+      "COUPLE vs BEST FRIENDS: The Truth Gets Exposed (3.0x)"
+     ]
+    },
+    "things nobody tells you about": {
+     "returned": 50,
+     "new": 28,
+     "outliers": 2,
+     "examples": [
+      "The Reincarnation Truth Nobody Tells You: You've Been Everything | Dolores Canno (13.9x)",
+      "What Nobody Tells You About Buying a Ford Bronco (4.0x)"
+     ]
+    },
+    "I did the thing everyone told me not to": {
+     "returned": 19,
+     "new": 19,
+     "outliers": 0,
+     "examples": []
+    },
+    "I asked strangers": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 0,
+     "examples": []
+    },
+    "realistic day in my life computer science student": {
+     "returned": 36,
+     "new": 34,
+     "outliers": 0,
+     "examples": []
+    },
+    "day in the life cs student europe": {
+     "returned": 1,
+     "new": 1,
+     "outliers": 0,
+     "examples": []
+    },
+    "productive day in my life student": {
+     "returned": 50,
+     "new": 45,
+     "outliers": 0,
+     "examples": []
+    },
+    "day in my life vlog 20s": {
+     "returned": 44,
+     "new": 44,
+     "outliers": 0,
+     "examples": []
+    },
+    "day in my life gym and studying": {
+     "returned": 50,
+     "new": 45,
+     "outliers": 1,
+     "examples": [
+      "College Diaries 📚 productive days in my life, studying, gym, adulting..? (3.3x)"
+     ]
+    },
+    "week in my life university student": {
+     "returned": 50,
+     "new": 43,
+     "outliers": 0,
+     "examples": []
+    },
+    "day in my life software engineering student": {
+     "returned": 50,
+     "new": 42,
+     "outliers": 0,
+     "examples": []
+    },
+    "day in my life studying abroad student": {
+     "returned": 50,
+     "new": 45,
+     "outliers": 1,
+     "examples": [
+      "give me 20 minutes and i’ll prepare you for life abroad (money, jobs, housing &  (8.9x)"
+     ]
+    },
+    "a normal day in my life college student": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 1,
+     "examples": [
+      "Day In the life at Madinah University (3.0x)"
+     ]
+    },
+    "exam season day in my life": {
+     "returned": 50,
+     "new": 43,
+     "outliers": 1,
+     "examples": [
+      "4 AM Morning Study Routine | UPSC Aspirant's Day in My Life | Productive Study V (5.8x)"
+     ]
+    },
+    "I tried coding a game in one hour": {
+     "returned": 13,
+     "new": 11,
+     "outliers": 0,
+     "examples": []
+    },
+    "exploring weird websites": {
+     "returned": 24,
+     "new": 24,
+     "outliers": 0,
+     "examples": []
+    },
+    "trying cool apps you didn't know existed": {
+     "returned": 11,
+     "new": 9,
+     "outliers": 0,
+     "examples": []
+    },
+    "internet rabbit hole": {
+     "returned": 50,
+     "new": 44,
+     "outliers": 0,
+     "examples": []
+    },
+    "going through my old videos commentary": {
+     "returned": 11,
+     "new": 11,
+     "outliers": 0,
+     "examples": []
+    },
+    "I tried every": {
+     "returned": 50,
+     "new": 45,
+     "outliers": 2,
+     "examples": [
+      "I Tried 5 Levels of Trampoline Parks (4.7x)",
+      "I Tested AI Beds! (3.9x)"
+     ]
+    },
+    "testing viral apps": {
+     "returned": 50,
+     "new": 48,
+     "outliers": 0,
+     "examples": []
+    },
+    "rating my subscribers": {
+     "returned": 50,
+     "new": 46,
+     "outliers": 0,
+     "examples": []
+    },
+    "I let my viewers decide": {
+     "returned": 50,
+     "new": 46,
+     "outliers": 0,
+     "examples": []
+    },
+    "I copied a youtuber until he noticed me": {
+     "returned": 10,
+     "new": 10,
+     "outliers": 0,
+     "examples": []
+    },
+    "I spent 24 hours doing": {
+     "returned": 50,
+     "new": 39,
+     "outliers": 2,
+     "examples": [
+      "24 Hours On Omegle With A BADDIE! (6.6x)",
+      "I Spent 24 Hours With America's Most Controversial Sheriff (3.1x)"
+     ]
+    },
+    "I tried living like": {
+     "returned": 50,
+     "new": 49,
+     "outliers": 1,
+     "examples": [
+      "She Tried Petting A Hyena Like A Puppy On LIVE. Chat Begged Her To Stop. (3.4x)"
+     ]
+    },
+    "I pretended to be": {
+     "returned": 50,
+     "new": 42,
+     "outliers": 0,
+     "examples": []
+    },
+    "I followed a routine for 24 hours": {
+     "returned": 48,
+     "new": 45,
+     "outliers": 0,
+     "examples": []
+    },
+    "learning to code journey": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 0,
+     "examples": []
+    },
+    "I built an app": {
+     "returned": 50,
+     "new": 40,
+     "outliers": 0,
+     "examples": []
+    },
+    "coding vlog": {
+     "returned": 50,
+     "new": 49,
+     "outliers": 0,
+     "examples": []
+    },
+    "first year computer science student honest": {
+     "returned": 13,
+     "new": 13,
+     "outliers": 0,
+     "examples": []
+    },
+    "how I study effectively": {
+     "returned": 50,
+     "new": 45,
+     "outliers": 0,
+     "examples": []
+    },
+    "university student routine": {
+     "returned": 50,
+     "new": 49,
+     "outliers": 0,
+     "examples": []
+    },
+    "advice for people in their 20s": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 0,
+     "examples": []
+    },
+    "honest advice from my first year of university": {
+     "returned": 8,
+     "new": 8,
+     "outliers": 0,
+     "examples": []
+    },
+    "what I learned in my first year of university": {
+     "returned": 12,
+     "new": 11,
+     "outliers": 0,
+     "examples": []
+    },
+    "lessons I learned the hard way": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 0,
+     "examples": []
+    },
+    "my productivity system honest": {
+     "returned": 1,
+     "new": 1,
+     "outliers": 0,
+     "examples": []
+    },
+    "my morning routine honest": {
+     "returned": 50,
+     "new": 49,
+     "outliers": 0,
+     "examples": []
+    },
+    "cinematic short film about life": {
+     "returned": 50,
+     "new": 47,
+     "outliers": 0,
+     "examples": []
+    },
+    "personal video essay": {
+     "returned": 50,
+     "new": 40,
+     "outliers": 3,
+     "examples": [
+      "Every Man MUST Study Michael Corleone (52.6x)",
+      "The Power of Refusing to Lower Your Standards (3.9x)",
+      "Our Star Wars Collections Aren’t Forever (3.1x)"
+     ]
+    },
+    "short film about growing up": {
+     "returned": 50,
+     "new": 48,
+     "outliers": 0,
+     "examples": []
+    },
+    "things I wish I knew earlier": {
+     "returned": 50,
+     "new": 35,
+     "outliers": 1,
+     "examples": [
+      "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner (4.6x)"
+     ]
+    },
+    "I ranked every": {
+     "returned": 50,
+     "new": 43,
+     "outliers": 0,
+     "examples": []
+    },
+    "tier list": {
+     "returned": 50,
+     "new": 46,
+     "outliers": 1,
+     "examples": [
+      "Reacting To Explosions Tier List! (4.5x)"
+     ]
+    },
+    "trending US / People & Blogs": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending US / Comedy": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending US / Entertainment": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending US / Howto & Style": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending US / Education": {
+     "returned": 1,
+     "new": 1,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending US / Science & Tech": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / People & Blogs": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / Comedy": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / Entertainment": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / Howto & Style": {
+     "returned": 50,
+     "new": 50,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / Education": {
+     "returned": 1,
+     "new": 1,
+     "outliers": 0,
+     "examples": []
+    },
+    "trending GB / Science & Tech": {
+     "returned": 49,
+     "new": 48,
+     "outliers": 0,
+     "examples": []
+    }
+   }
   }
  ]
 }
