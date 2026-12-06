@@ -1,0 +1,22 @@
+# Your Life at Every Level of Learning to Code
+Day Zero | 54,523 views vs usual 600 (90.9x) | 19 min | https://www.youtube.com/watch?v=ERI_2wwX0jg
+
+## Transcript
+(unavailable: watch the video itself)
+
+## Top comments (by relevance)
+(30 likes) I actually had to smile a couple of times during the video, because I could see myself and the thoughts I had a couple of years ago. I'm a tech lead now.
+(2 likes) Nostalgic at the end...AI is robbing us of the excitement of the process of learning.
+(8 likes) Your explanation is well made This deserves recognition.
+(1 likes) I've been a developer for over 27 years, and this is a great video. This definitely helps new devs starting in the industry, thanks.
+(4 likes) Emergency exit door for junior devs...😂
+(2 likes) I'm trying to learn TypeScript now been at it for months keep taking time off and picking back up.
+(3 likes) not my story but my coworker. He was building a SQL query to pull something from the mainframe, and the platform the Data Analyst had to use at the time was a really bad web based platform. And the response from the server was "Error" wouldn't even say what or where. So hes standing there in the office staring at a 42" plasma screen with the code there trying to find what the problem is. One of th
+(3 likes) It is thing of past now a days people just can't fix error themselves they just jump staright to ai.
+(1 likes) COOL Video🎉
+(2 likes) everyone saying you can't find job💔
+(4 likes) goood bro, dont stop, post more
+(2 likes) Great video. Have to save it and watch again once i reach the next level
+(1 likes) i love it
+(2 likes) So relatable
+(0 likes) Именно так я и учусь до сих пор программированию на Пайтон. Хоть и написал уже кучу десктопа, но все равно нет нет и пишу иногда ахинею какую-то, а потом сижу и думаю почему не работает. Со временем понял одно, что одного Пайтон недостаточно, чтобы заработать этим и нужно знать ещё несколько языков, что меня не очень обрадовало скажу честно. Меня вообще привлекло программирование из-за самого язык
