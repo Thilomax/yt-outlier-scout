@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "pool_days": 7,
-  "new_today": 15,
-  "count": 101,
+  "new_today": 11,
+  "count": 94,
   "outliers": [
     {
       "video_id": "8v7UYmVQOJs",
@@ -19,7 +19,7 @@
       "query": "cinematic short film about life",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/8v7UYmVQOJs.txt"
     },
     {
@@ -37,7 +37,7 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/TNQjKMospGA.txt"
     },
     {
@@ -55,7 +55,7 @@
       "query": "I spent a day as",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uz27RzR4Ed4.txt"
     },
     {
@@ -73,35 +73,8 @@
       "query": "internet rabbit hole",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/DfCUXMmz5XA.txt"
-    },
-    {
-      "video_id": "9tjvjjCVRiI",
-      "title": "I Ranked Every New Character in Castle Crashers Refracted",
-      "url": "https://www.youtube.com/watch?v=9tjvjjCVRiI",
-      "channel": "Reckerless",
-      "subscribers": 85400,
-      "views": 302621,
-      "channel_median_views": 2378,
-      "outlier_score": 127.3,
-      "published": "2026-10-26",
-      "duration_min": 16,
-      "topic": "Lists and rankings",
-      "query": "I ranked every",
-      "chapters": [
-        "00:00 Intro",
-        "00:25 Training Dummy",
-        "04:22 The Son",
-        "07:10 Gamersupps Ad",
-        "07:50 Cybernid",
-        "09:50 Prismback",
-        "12:18 The Contramancer",
-        "15:28 Outro"
-      ],
-      "found": "2026-11-30",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/9tjvjjCVRiI.txt"
     },
     {
       "video_id": "ltZAzIIN_kE",
@@ -118,26 +91,8 @@
       "query": "I tested every",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/ltZAzIIN_kE.txt"
-    },
-    {
-      "video_id": "n62XQvnvQWU",
-      "title": "Ranking Every FNAF Office (Worst to Best)",
-      "url": "https://www.youtube.com/watch?v=n62XQvnvQWU",
-      "channel": "GentleHorror",
-      "subscribers": 26200,
-      "views": 173837,
-      "channel_median_views": 1843,
-      "outlier_score": 94.3,
-      "published": "2026-11-01",
-      "duration_min": 19,
-      "topic": "Lists and rankings",
-      "query": "I ranked every",
-      "chapters": [],
-      "found": "2026-11-30",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/n62XQvnvQWU.txt"
     },
     {
       "video_id": "ERI_2wwX0jg",
@@ -154,7 +109,7 @@
       "query": "learning to code journey",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/ERI_2wwX0jg.txt"
     },
     {
@@ -172,7 +127,7 @@
       "query": "I pretended to be",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/pCtxxSFqXgc.txt"
     },
     {
@@ -190,26 +145,8 @@
       "query": "day in my life gym and studying",
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/o8NuvqYXNEc.txt"
-    },
-    {
-      "video_id": "4WutklK2SS4",
-      "title": "GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner",
-      "url": "https://www.youtube.com/watch?v=4WutklK2SS4",
-      "channel": "IceManIsaac",
-      "subscribers": 643000,
-      "views": 2350334,
-      "channel_median_views": 39545,
-      "outlier_score": 59.4,
-      "published": "2026-11-27",
-      "duration_min": 25,
-      "topic": "Lists and rankings",
-      "query": "things I wish I knew earlier",
-      "chapters": [],
-      "found": "2026-11-30",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/4WutklK2SS4.txt"
     },
     {
       "video_id": "Ebz0JzJJvfg",
@@ -235,7 +172,7 @@
         "11:37 - What Every Man Should Actually Learn"
       ],
       "found": "2026-12-05",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Ebz0JzJJvfg.txt"
     },
     {
@@ -253,26 +190,8 @@
       "query": "cinematic short film about life",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/EMSQtqUIlXY.txt"
-    },
-    {
-      "video_id": "7yK3nLjarBk",
-      "title": "I Spent 24 Hours Hunting DMZ Exfil Campers...",
-      "url": "https://www.youtube.com/watch?v=7yK3nLjarBk",
-      "channel": "TheTacticalBrit",
-      "subscribers": 193000,
-      "views": 603664,
-      "channel_median_views": 22441,
-      "outlier_score": 26.9,
-      "published": "2026-11-05",
-      "duration_min": 25,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I spent 24 hours doing",
-      "chapters": [],
-      "found": "2026-11-30",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/7yK3nLjarBk.txt"
     },
     {
       "video_id": "uLrtvpHQgGA",
@@ -289,7 +208,7 @@
       "query": "things nobody tells you about",
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uLrtvpHQgGA.txt"
     },
     {
@@ -319,26 +238,34 @@
         "18:27 Outro"
       ],
       "found": "2026-12-03",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/_wU8wQJdvXg.txt"
     },
     {
-      "video_id": "nlxKZbPTPcQ",
-      "title": "Is it true that majority of medical students “fails” in 1st internal exam?? [MBBS/FMGE]",
-      "url": "https://www.youtube.com/watch?v=nlxKZbPTPcQ",
-      "channel": "Vivek Sir's Physiology",
-      "subscribers": 68100,
-      "views": 24898,
-      "channel_median_views": 1038,
-      "outlier_score": 24.0,
-      "published": "2026-10-21",
-      "duration_min": 13,
-      "topic": "Advice from my own experience",
-      "query": "what I learned in my first year of university",
-      "chapters": [],
-      "found": "2026-11-30",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/nlxKZbPTPcQ.txt"
+      "video_id": "-R5hqX_lWvU",
+      "title": "F1 Drivers Try Cooking Texas BBQ for the First Time!",
+      "url": "https://www.youtube.com/watch?v=-R5hqX_lWvU",
+      "channel": "Atlassian Williams F1 Team",
+      "subscribers": 668000,
+      "views": 479737,
+      "channel_median_views": 19909,
+      "outlier_score": 24.1,
+      "published": "2026-10-24",
+      "duration_min": 23,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tried it for the first time",
+      "chapters": [
+        "0:00 Coming Up",
+        "0:17 Intro",
+        "1:07 Carlos' Menu",
+        "2:37 Alex's Menu",
+        "4:31 Cooking",
+        "15:46 The Taste Test",
+        "22:06 Results"
+      ],
+      "found": "2026-12-07",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/-R5hqX_lWvU.txt"
     },
     {
       "video_id": "82KFz6SPqqA",
@@ -355,7 +282,7 @@
       "query": "I asked strangers",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/82KFz6SPqqA.txt"
     },
     {
@@ -373,7 +300,7 @@
       "query": "things I wish I knew earlier",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/eOMbST9pga4.txt"
     },
     {
@@ -391,8 +318,39 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/bz2a5jWEyDQ.txt"
+    },
+    {
+      "video_id": "4XxBiFM0laE",
+      "title": "114+ GTA 6 Mechanics You'll Wish You Knew SOONER!",
+      "url": "https://www.youtube.com/watch?v=4XxBiFM0laE",
+      "channel": "FlubbyDubzz",
+      "subscribers": 7670,
+      "views": 177144,
+      "channel_median_views": 7894,
+      "outlier_score": 22.4,
+      "published": "2026-12-04",
+      "duration_min": 32,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [
+        "0:00 The edge of the map",
+        "0:41 Your car",
+        "3:46 Scooter Bros and getting around",
+        "8:14 Building a car that survives",
+        "12:56 The cops and your reputation",
+        "15:58 Combat and stealth",
+        "19:58 Focus",
+        "21:42 Money",
+        "24:41 Your phone and the menus",
+        "26:27 Being a menace",
+        "27:11 The airport and the edge of the map",
+        "29:05 Settings"
+      ],
+      "found": "2026-12-07",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/4XxBiFM0laE.txt"
     },
     {
       "video_id": "qlitVMib9WE",
@@ -409,7 +367,7 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/qlitVMib9WE.txt"
     },
     {
@@ -427,7 +385,7 @@
       "query": "I let my viewers decide",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/kdEo9I32gys.txt"
     },
     {
@@ -450,7 +408,7 @@
         "8:28 Surviving the chaos"
       ],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/nbGANO7EKB8.txt"
     },
     {
@@ -468,7 +426,7 @@
       "query": "I spent a day as",
       "chapters": [],
       "found": "2026-12-05",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/c7YhdgQU6zc.txt"
     },
     {
@@ -486,7 +444,7 @@
       "query": "testing viral apps",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/v_XdN5-ya9A.txt"
     },
     {
@@ -514,23 +472,9 @@
         "12:01 - Listening To The Original",
         "13:03 - Final Thoughts From Moa"
       ],
-      "found": "2026-12-03"
-    },
-    {
-      "video_id": "mE_QSOXm7-w",
-      "title": "The 2028 Democrat Tier List: Who Can Actually Win?",
-      "url": "https://www.youtube.com/watch?v=mE_QSOXm7-w",
-      "channel": "The United States Chronicles",
-      "subscribers": 18900,
-      "views": 670709,
-      "channel_median_views": 44350,
-      "outlier_score": 15.1,
-      "published": "2026-11-10",
-      "duration_min": 13,
-      "topic": "Lists and rankings",
-      "query": "tier list",
-      "chapters": [],
-      "found": "2026-11-30"
+      "found": "2026-12-03",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/jtIDEwUkAmE.txt"
     },
     {
       "video_id": "RUvBl4vH3OQ",
@@ -562,7 +506,9 @@
         "10:24 CapCut vs Dinoctor: side-by-side result",
         "10:30 Free project files + the Dinoctor YouTube channel"
       ],
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/RUvBl4vH3OQ.txt"
     },
     {
       "video_id": "O-T-N6ueD6E",
@@ -584,7 +530,9 @@
         "11:42 Nature Spirits and Group Souls",
         "14:15 Every Race, Every Religion"
       ],
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/O-T-N6ueD6E.txt"
     },
     {
       "video_id": "tlDIuljqDvw",
@@ -612,33 +560,6 @@
       "found": "2026-12-04"
     },
     {
-      "video_id": "qWburgKKWiU",
-      "title": "10 Things Nobody Tells You After Paying Off Your UK House (Check Your Deeds!)",
-      "url": "https://www.youtube.com/watch?v=qWburgKKWiU",
-      "channel": " Brick & Deed UK — Arthur Pendelton",
-      "subscribers": 1920,
-      "views": 67433,
-      "channel_median_views": 6206,
-      "outlier_score": 10.9,
-      "published": "2026-11-27",
-      "duration_min": 27,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "things nobody tells you about",
-      "chapters": [
-        "00:00 Introduction",
-        "02:12 #10 Property Buyer Trap",
-        "04:11 #9 Title Fraud Target",
-        "06:39 #8 Unregistered Paper Deeds",
-        "08:42 #7 Buildings Insurance Underinsurance",
-        "11:13 #6 Lifestyle Creep Trap",
-        "13:22 #5 25-Year Wear & Tear Cycle",
-        "17:38 #3 Gifting Your House Trap",
-        "20:11 #2 Slick Daytime-Television Solution Marketed",
-        "22:20 #1 Missing Power of Attorney"
-      ],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "7OE4ZG1OXqc",
       "title": "What NOBODY Tells You About Drones and Camping | FULL DRONE GUIDE With The Antigravity A1",
       "url": "https://www.youtube.com/watch?v=7OE4ZG1OXqc",
@@ -655,22 +576,6 @@
       "found": "2026-12-04"
     },
     {
-      "video_id": "VEwCZoIWdsA",
-      "title": "Riding a Motorcycle After 70: What Nobody Tells You",
-      "url": "https://www.youtube.com/watch?v=VEwCZoIWdsA",
-      "channel": "Ladd Radley",
-      "subscribers": 2060,
-      "views": 43767,
-      "channel_median_views": 4172,
-      "outlier_score": 10.5,
-      "published": "2026-11-26",
-      "duration_min": 20,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "things nobody tells you about",
-      "chapters": [],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "fqHKgPPYwGo",
       "title": "my straight-A study system for final exams",
       "url": "https://www.youtube.com/watch?v=fqHKgPPYwGo",
@@ -685,22 +590,6 @@
       "query": "exam season day in my life",
       "chapters": [],
       "found": "2026-12-04"
-    },
-    {
-      "video_id": "T1vPOG71oHk",
-      "title": "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)",
-      "url": "https://www.youtube.com/watch?v=T1vPOG71oHk",
-      "channel": "MrDalekJD",
-      "subscribers": 2900000,
-      "views": 1584153,
-      "channel_median_views": 152905,
-      "outlier_score": 10.4,
-      "published": "2026-11-19",
-      "duration_min": 21,
-      "topic": "Lists and rankings",
-      "query": "things I wish I knew earlier",
-      "chapters": [],
-      "found": "2026-11-30"
     },
     {
       "video_id": "M4mEd9gQI-w",
@@ -793,20 +682,36 @@
       "found": "2026-12-06"
     },
     {
-      "video_id": "rzbNsTljYZI",
-      "title": "15 Things I WISH I Knew Before Finishing Chapter 2 (GTA 6)",
-      "url": "https://www.youtube.com/watch?v=rzbNsTljYZI",
-      "channel": "Jaac",
-      "subscribers": 331000,
-      "views": 341535,
-      "channel_median_views": 41812,
-      "outlier_score": 8.2,
-      "published": "2026-11-26",
-      "duration_min": 14,
-      "topic": "Lists and rankings",
-      "query": "things I wish I knew earlier",
+      "video_id": "jR1vY2pzQDc",
+      "title": "I Bought 16 Broken Xboxes for $2,000 - How Many Can I Fix?",
+      "url": "https://www.youtube.com/watch?v=jR1vY2pzQDc",
+      "channel": "Joey Does Tech",
+      "subscribers": 245000,
+      "views": 347329,
+      "channel_median_views": 39614,
+      "outlier_score": 8.8,
+      "published": "2026-12-04",
+      "duration_min": 51,
+      "topic": "Trending: Science & Tech",
+      "query": "trending GB / Science & Tech",
       "chapters": [],
-      "found": "2026-11-30"
+      "found": "2026-12-07"
+    },
+    {
+      "video_id": "2lx7PZRBYm0",
+      "title": "What is Galatasaray Away REALLY Like for English Football Fans? 🇹🇷",
+      "url": "https://www.youtube.com/watch?v=2lx7PZRBYm0",
+      "channel": "Villa On Tour",
+      "subscribers": 88500,
+      "views": 422962,
+      "channel_median_views": 50698,
+      "outlier_score": 8.3,
+      "published": "2026-11-25",
+      "duration_min": 21,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [],
+      "found": "2026-12-07"
     },
     {
       "video_id": "F0mx3GoAxAc",
@@ -931,6 +836,22 @@
       "found": "2026-12-02"
     },
     {
+      "video_id": "B4YwHgDn2AA",
+      "title": "I Spent A Day as a Tourist in GTA6",
+      "url": "https://www.youtube.com/watch?v=B4YwHgDn2AA",
+      "channel": "bensmotel",
+      "subscribers": 26000,
+      "views": 425748,
+      "channel_median_views": 61622,
+      "outlier_score": 6.9,
+      "published": "2026-12-03",
+      "duration_min": 20,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I spent a day as",
+      "chapters": [],
+      "found": "2026-12-07"
+    },
+    {
       "video_id": "rq_HHz9teYI",
       "title": "Drum Legend Steve Ferrone Hears \"Bring Me To Life\" For The First Time",
       "url": "https://www.youtube.com/watch?v=rq_HHz9teYI",
@@ -992,31 +913,6 @@
       "found": "2026-12-04"
     },
     {
-      "video_id": "goE76cylqiU",
-      "title": "Which Jurassic Park Movie Would Kill You First? I Ranked Them All",
-      "url": "https://www.youtube.com/watch?v=goE76cylqiU",
-      "channel": "Shadows",
-      "subscribers": 244000,
-      "views": 351851,
-      "channel_median_views": 60531,
-      "outlier_score": 5.8,
-      "published": "2026-10-27",
-      "duration_min": 12,
-      "topic": "Lists and rankings",
-      "query": "I ranked every",
-      "chapters": [
-        "00:00 Intro",
-        "00:25 7th",
-        "01:50 6th",
-        "03:14 5th",
-        "04:46 4th",
-        "06:08 3rd",
-        "07:23 2nd",
-        "08:32 1st"
-      ],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "MJev56gBeTA",
       "title": "4 AM Morning Study Routine | UPSC Aspirant's Day in My Life | Productive Study Vlog 📚",
       "url": "https://www.youtube.com/watch?v=MJev56gBeTA",
@@ -1033,22 +929,6 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "KSdm_4XoCF0",
-      "title": "What being a Niqabi in Canada ACTUALLY looks like 🇨🇦 | Boba, Shopping & Studying",
-      "url": "https://www.youtube.com/watch?v=KSdm_4XoCF0",
-      "channel": "Sara travels",
-      "subscribers": 7020,
-      "views": 150609,
-      "channel_median_views": 27252,
-      "outlier_score": 5.5,
-      "published": "2026-11-02",
-      "duration_min": 17,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "what it's actually like to",
-      "chapters": [],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "AtkCBxEnrNE",
       "title": "I Tested Every Gilla VR Amazon Gadget",
       "url": "https://www.youtube.com/watch?v=AtkCBxEnrNE",
@@ -1063,41 +943,6 @@
       "query": "I tested every",
       "chapters": [],
       "found": "2026-12-04"
-    },
-    {
-      "video_id": "eA4ej26cAb8",
-      "title": "I Ranked Every World Leader's Boxing (Worst To Best)",
-      "url": "https://www.youtube.com/watch?v=eA4ej26cAb8",
-      "channel": "Tony Jeffries",
-      "subscribers": 3170000,
-      "views": 431583,
-      "channel_median_views": 81986,
-      "outlier_score": 5.3,
-      "published": "2026-10-31",
-      "duration_min": 15,
-      "topic": "Lists and rankings",
-      "query": "I ranked every",
-      "chapters": [
-        "00:00 I Ranked Every World Leader's Boxing (Worst To Best)",
-        "00:25 Keir Starmer’s Boxing Technique",
-        "01:12 Justin Trudeau’s Sparring Session",
-        "02:23 Boris Johnson on the Pads",
-        "04:47 Emmanuel Macron’s Boxing Skills",
-        "06:01 Mexican President Claudia Sheinbaum Boxing Combinations",
-        "08:04 Sadiq Khan on the Pads",
-        "08:31 Mitt Romney vs Evander Holyfield",
-        "09:41 Prince William’s Boxing Technique",
-        "10:06 Prince Harry’s Footwork Drill",
-        "10:38 Karol Nawrocki Hits the Pads with Manny Pacquiao",
-        "11:36 Nigel Farage with Derek Chisora",
-        "12:02 Joko Widodo’s Boxing Training",
-        "13:18 Manny Pacquiao’s Speed and Footwork",
-        "14:13 Kyiv Mayor Vitali Klitschko’s Boxing Skills",
-        "14:44 Luke Campbell’s Southpaw Boxing",
-        "15:54 Donald Trump in WWE",
-        "16:58 Tony’s S-Tier Plus Picks"
-      ],
-      "found": "2026-11-30"
     },
     {
       "video_id": "qWDLI_qAgGA",
@@ -1260,6 +1105,22 @@
       "found": "2026-12-05"
     },
     {
+      "video_id": "0KTB6hXgkoY",
+      "title": "I Spent 24 Hours Robbing Houses in GTA 6",
+      "url": "https://www.youtube.com/watch?v=0KTB6hXgkoY",
+      "channel": "mau",
+      "subscribers": 2280000,
+      "views": 392337,
+      "channel_median_views": 87952,
+      "outlier_score": 4.5,
+      "published": "2026-11-30",
+      "duration_min": 30,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I spent 24 hours doing",
+      "chapters": [],
+      "found": "2026-12-07"
+    },
+    {
       "video_id": "7yQd_ubWGVw",
       "title": "THE TRUTH FINALLY COMES OUT! 😱 | The Billionaire’s Hidden Legacy | Episode 23",
       "url": "https://www.youtube.com/watch?v=7yQd_ubWGVw",
@@ -1334,22 +1195,6 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "jb1JCimNgts",
-      "title": "SWITCHING GIRLFRIENDS FOR 24 HOURS!",
-      "url": "https://www.youtube.com/watch?v=jb1JCimNgts",
-      "channel": "Dobre Brothers",
-      "subscribers": 13500000,
-      "views": 923651,
-      "channel_median_views": 237130,
-      "outlier_score": 3.9,
-      "published": "2026-11-21",
-      "duration_min": 20,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I spent 24 hours doing",
-      "chapters": [],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "VagYHq4gWVs",
       "title": "Rating my subscribers GUNS (GETS CRAZY) 🔥 OR 🗑️? #6",
       "url": "https://www.youtube.com/watch?v=VagYHq4gWVs",
@@ -1420,36 +1265,32 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "29Blmk_ePXs",
-      "title": "7 iPhone Hacks - THAT WILL BLOW YOUR MIND !",
-      "url": "https://www.youtube.com/watch?v=29Blmk_ePXs",
-      "channel": "iReviews",
-      "subscribers": 445000,
-      "views": 35079,
-      "channel_median_views": 9278,
-      "outlier_score": 3.8,
-      "published": "2026-11-11",
-      "duration_min": 9,
-      "topic": "PC-only (facecam + screen, under 2h to record)",
-      "query": "trying cool apps you didn't know existed",
-      "chapters": [],
-      "found": "2026-11-30"
-    },
-    {
-      "video_id": "W39lF0LUUgA",
-      "title": "Goodbye! - We are stepping away from YouTube",
-      "url": "https://www.youtube.com/watch?v=W39lF0LUUgA",
-      "channel": "The Bazzas",
-      "subscribers": 20400,
-      "views": 49735,
-      "channel_median_views": 13049,
-      "outlier_score": 3.8,
-      "published": "2026-11-27",
+      "video_id": "y-j0uwW4spA",
+      "title": "It Took Me 1 Year to Perfect This Pizza Dough",
+      "url": "https://www.youtube.com/watch?v=y-j0uwW4spA",
+      "channel": "Giovanni Siracusa",
+      "subscribers": 274000,
+      "views": 696280,
+      "channel_median_views": 180298,
+      "outlier_score": 3.9,
+      "published": "2026-11-21",
       "duration_min": 20,
-      "topic": "Trending: People & Blogs",
-      "query": "trending GB / People & Blogs",
-      "chapters": [],
-      "found": "2026-11-30"
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I spent 24 hours doing",
+      "chapters": [
+        "0:00 My Year of Perfecting Pizza Dough",
+        "0:46 The Four Ingredients",
+        "1:17 The White Board",
+        "3:42 Mixing the Dough",
+        "6:17 Bulk Fermentation",
+        "8:16 Dividing and Shaping the Dough Balls",
+        "13:22 Dough is Ready",
+        "13:40 Ingredients for Making a Pizza",
+        "14:47 Making a Margherita Pizza",
+        "17:33 Baking in the Roccbox",
+        "18:15 The Finished Pizza!"
+      ],
+      "found": "2026-12-07"
     },
     {
       "video_id": "KmWOxuHeRpo",
@@ -1500,6 +1341,22 @@
       "found": "2026-12-05"
     },
     {
+      "video_id": "Ws6mErBrWGo",
+      "title": "I Watched GTA 6 NPCs for 24 Hours… It Got Dark",
+      "url": "https://www.youtube.com/watch?v=Ws6mErBrWGo",
+      "channel": "TheTacticalBrit",
+      "subscribers": 193000,
+      "views": 68289,
+      "channel_median_views": 18714,
+      "outlier_score": 3.6,
+      "published": "2026-11-19",
+      "duration_min": 16,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I followed a routine for 24 hours",
+      "chapters": [],
+      "found": "2026-12-07"
+    },
+    {
       "video_id": "eV9UNbsWCSk",
       "title": "OG British Highschoolers Try Michelin Star Food for the First Time!",
       "url": "https://www.youtube.com/watch?v=eV9UNbsWCSk",
@@ -1532,20 +1389,30 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "8_ex8qOVfN4",
-      "title": "Revealing Our New Caregiver!",
-      "url": "https://www.youtube.com/watch?v=8_ex8qOVfN4",
-      "channel": "Squirmy and Grubs",
-      "subscribers": 1870000,
-      "views": 499832,
-      "channel_median_views": 149198,
-      "outlier_score": 3.4,
-      "published": "2026-11-25",
-      "duration_min": 14,
-      "topic": "Trending: People & Blogs",
-      "query": "trending US / People & Blogs",
-      "chapters": [],
-      "found": "2026-11-30"
+      "video_id": "9afCBgfM10Q",
+      "title": "HOW TO START YOUR WINTER ARC 🎧 change your life before 2027!",
+      "url": "https://www.youtube.com/watch?v=9afCBgfM10Q",
+      "channel": "Michaela Bento",
+      "subscribers": 357000,
+      "views": 405309,
+      "channel_median_views": 116733,
+      "outlier_score": 3.5,
+      "published": "2026-10-29",
+      "duration_min": 33,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "productive day in my life student",
+      "chapters": [
+        "00:00 intro + my morning routine",
+        "4:04 my journaling methods",
+        "8:50 DREO Warm & Cool Mist Humidifier 717S",
+        "11:10 PILATES CLASS",
+        "14:23 grocery shop, fridge clean out + haul",
+        "18:20 WINTER ARC GAME PLAN",
+        "26:33 dinner + winter arc mood board",
+        "30:35 what i'm reading",
+        "31:51 thank you for watching!"
+      ],
+      "found": "2026-12-07"
     },
     {
       "video_id": "QoXWk8WnIBc",
@@ -1669,22 +1536,6 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "woN9mvA_7qc",
-      "title": "Ranking Every SNIPER Skin in Rivals...",
-      "url": "https://www.youtube.com/watch?v=woN9mvA_7qc",
-      "channel": "Swift",
-      "subscribers": 407000,
-      "views": 481311,
-      "channel_median_views": 156727,
-      "outlier_score": 3.1,
-      "published": "2026-11-12",
-      "duration_min": 33,
-      "topic": "Lists and rankings",
-      "query": "I ranked every",
-      "chapters": [],
-      "found": "2026-11-30"
-    },
-    {
       "video_id": "wbSq2Rd0RNA",
       "title": "British Highschoolers try Costco Food for the first time!",
       "url": "https://www.youtube.com/watch?v=wbSq2Rd0RNA",
@@ -1791,6 +1642,38 @@
         "43:58 What If It All Works Out?"
       ],
       "found": "2026-12-06"
+    },
+    {
+      "video_id": "kFri0EUY978",
+      "title": "Productive Cozy Uni Vlog ☁️🌸🎧|University of Leicester- Medical/Clinical sciences 2nd Year",
+      "url": "https://www.youtube.com/watch?v=kFri0EUY978",
+      "channel": "Omeyi Shuaibu ",
+      "subscribers": 4240,
+      "views": 10940,
+      "channel_median_views": 3578,
+      "outlier_score": 3.1,
+      "published": "2026-11-29",
+      "duration_min": 52,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "week in my life university student",
+      "chapters": [],
+      "found": "2026-12-07"
+    },
+    {
+      "video_id": "0fP4lLA-vZA",
+      "title": "I Spent 24 Hours Robbing Stores in GTA 6",
+      "url": "https://www.youtube.com/watch?v=0fP4lLA-vZA",
+      "channel": "Vadact",
+      "subscribers": 1370000,
+      "views": 1443632,
+      "channel_median_views": 466391,
+      "outlier_score": 3.1,
+      "published": "2026-11-19",
+      "duration_min": 38,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I spent 24 hours doing",
+      "chapters": [],
+      "found": "2026-12-07"
     },
     {
       "video_id": "2HUwMDkQJfs",
@@ -1937,7 +1820,7 @@
       "duration_min": 14,
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "RequestBlocked",
+      "transcript_error": "IpBlocked",
       "transcript": "transcripts/lb7GDr5XJ6k.txt"
     },
     {
@@ -1955,7 +1838,7 @@
       "duration_min": 57,
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/iNyq9PMynRE.txt"
     },
     {
@@ -1973,7 +1856,7 @@
       "duration_min": 52,
       "chapters": [],
       "found": "2026-12-05",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/AFCUKa82G-4.txt"
     },
     {
@@ -1991,7 +1874,7 @@
       "duration_min": 14,
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/BeTF5ChiDoU.txt"
     },
     {
@@ -2009,9 +1892,9 @@
       "duration_min": 20,
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/W9deQmcSWnU.txt"
     }
   ],
-  "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)"
+  "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)"
 }
