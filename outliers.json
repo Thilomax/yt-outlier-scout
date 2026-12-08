@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "pool_days": 7,
-  "new_today": 11,
-  "count": 94,
+  "new_today": 12,
+  "count": 105,
   "outliers": [
     {
       "video_id": "8v7UYmVQOJs",
@@ -19,7 +19,7 @@
       "query": "cinematic short film about life",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/8v7UYmVQOJs.txt"
     },
     {
@@ -37,7 +37,7 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/TNQjKMospGA.txt"
     },
     {
@@ -55,8 +55,26 @@
       "query": "I spent a day as",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uz27RzR4Ed4.txt"
+    },
+    {
+      "video_id": "wTb_fmr8u00",
+      "title": "Americans & Chinese Try South African Amarula for the First Time😲🇿🇦🇺🇲🇨🇳",
+      "url": "https://www.youtube.com/watch?v=wTb_fmr8u00",
+      "channel": "Did You Know ",
+      "subscribers": 4910,
+      "views": 453609,
+      "channel_median_views": 2500,
+      "outlier_score": 181.4,
+      "published": "2026-11-22",
+      "duration_min": 29,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tried it for the first time",
+      "chapters": [],
+      "found": "2026-12-08",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/wTb_fmr8u00.txt"
     },
     {
       "video_id": "DfCUXMmz5XA",
@@ -73,7 +91,7 @@
       "query": "internet rabbit hole",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/DfCUXMmz5XA.txt"
     },
     {
@@ -91,7 +109,7 @@
       "query": "I tested every",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/ltZAzIIN_kE.txt"
     },
     {
@@ -109,7 +127,7 @@
       "query": "learning to code journey",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/ERI_2wwX0jg.txt"
     },
     {
@@ -127,7 +145,7 @@
       "query": "I pretended to be",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/pCtxxSFqXgc.txt"
     },
     {
@@ -145,7 +163,7 @@
       "query": "day in my life gym and studying",
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/o8NuvqYXNEc.txt"
     },
     {
@@ -172,8 +190,31 @@
         "11:37 - What Every Man Should Actually Learn"
       ],
       "found": "2026-12-05",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Ebz0JzJJvfg.txt"
+    },
+    {
+      "video_id": "C2Wd7_njV_U",
+      "title": "5 Things Nobody Tells You About Raising a Cane Corso to Age 2",
+      "url": "https://www.youtube.com/watch?v=C2Wd7_njV_U",
+      "channel": "Life Of Baine",
+      "subscribers": 1010,
+      "views": 46012,
+      "channel_median_views": 1379,
+      "outlier_score": 33.4,
+      "published": "2026-11-22",
+      "duration_min": 8,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "things nobody tells you about",
+      "chapters": [
+        "0:00 The Reality of Raising a Cane Corso",
+        "1:37 Why Early Training is Critical",
+        "2:39 The Power of Proper Socialization",
+        "3:55 Surviving the Teenage Phase"
+      ],
+      "found": "2026-12-08",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/C2Wd7_njV_U.txt"
     },
     {
       "video_id": "EMSQtqUIlXY",
@@ -190,7 +231,7 @@
       "query": "cinematic short film about life",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/EMSQtqUIlXY.txt"
     },
     {
@@ -208,8 +249,26 @@
       "query": "things nobody tells you about",
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uLrtvpHQgGA.txt"
+    },
+    {
+      "video_id": "pbZG-K1cb70",
+      "title": "‘TRUTH ABOUT MY NEPHEW PRINCE FURY DEBUT’ SHANE FURY BRUTAL | TYSON FURY MENTAL STATE | JOSHUA HEARN",
+      "url": "https://www.youtube.com/watch?v=pbZG-K1cb70",
+      "channel": "Boxing King Media",
+      "subscribers": 1110000,
+      "views": 144648,
+      "channel_median_views": 5888,
+      "outlier_score": 24.6,
+      "published": "2026-12-01",
+      "duration_min": 41,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "the truth about my",
+      "chapters": [],
+      "found": "2026-12-08",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/pbZG-K1cb70.txt"
     },
     {
       "video_id": "_wU8wQJdvXg",
@@ -238,7 +297,7 @@
         "18:27 Outro"
       ],
       "found": "2026-12-03",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/_wU8wQJdvXg.txt"
     },
     {
@@ -264,7 +323,7 @@
         "22:06 Results"
       ],
       "found": "2026-12-07",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/-R5hqX_lWvU.txt"
     },
     {
@@ -282,7 +341,7 @@
       "query": "I asked strangers",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/82KFz6SPqqA.txt"
     },
     {
@@ -300,8 +359,26 @@
       "query": "things I wish I knew earlier",
       "chapters": [],
       "found": "2026-12-02",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/eOMbST9pga4.txt"
+    },
+    {
+      "video_id": "vPgKsjE1cKk",
+      "title": "I Tested 7 Levels of Computer Viruses",
+      "url": "https://www.youtube.com/watch?v=vPgKsjE1cKk",
+      "channel": "Derk",
+      "subscribers": 23300,
+      "views": 1556628,
+      "channel_median_views": 68170,
+      "outlier_score": 22.8,
+      "published": "2026-11-08",
+      "duration_min": 8,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tested every",
+      "chapters": [],
+      "found": "2026-12-08",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/vPgKsjE1cKk.txt"
     },
     {
       "video_id": "bz2a5jWEyDQ",
@@ -318,7 +395,7 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/bz2a5jWEyDQ.txt"
     },
     {
@@ -349,7 +426,7 @@
         "29:05 Settings"
       ],
       "found": "2026-12-07",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/4XxBiFM0laE.txt"
     },
     {
@@ -367,7 +444,7 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/qlitVMib9WE.txt"
     },
     {
@@ -385,7 +462,7 @@
       "query": "I let my viewers decide",
       "chapters": [],
       "found": "2026-12-06",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/kdEo9I32gys.txt"
     },
     {
@@ -408,7 +485,7 @@
         "8:28 Surviving the chaos"
       ],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/nbGANO7EKB8.txt"
     },
     {
@@ -426,7 +503,7 @@
       "query": "I spent a day as",
       "chapters": [],
       "found": "2026-12-05",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/c7YhdgQU6zc.txt"
     },
     {
@@ -446,6 +523,22 @@
       "found": "2026-12-06",
       "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/v_XdN5-ya9A.txt"
+    },
+    {
+      "video_id": "n1Mds0YH0PY",
+      "title": "REALISTIC FINALS WEEK VLOG: stressed af, cafe lock in sessions, crashing out",
+      "url": "https://www.youtube.com/watch?v=n1Mds0YH0PY",
+      "channel": "Allison Chen",
+      "subscribers": 2020,
+      "views": 17096,
+      "channel_median_views": 1118,
+      "outlier_score": 15.3,
+      "published": "2026-12-05",
+      "duration_min": 15,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "week in my life university student",
+      "chapters": [],
+      "found": "2026-12-08"
     },
     {
       "video_id": "jtIDEwUkAmE",
@@ -913,6 +1006,38 @@
       "found": "2026-12-04"
     },
     {
+      "video_id": "mHKAS60adUA",
+      "title": "21 Mistakes You MUST Avoid Before Chapter 4 FREEZES Your Money! (GTA 6)",
+      "url": "https://www.youtube.com/watch?v=mHKAS60adUA",
+      "channel": "Jaac",
+      "subscribers": 333000,
+      "views": 317203,
+      "channel_median_views": 51430,
+      "outlier_score": 6.2,
+      "published": "2026-12-05",
+      "duration_min": 14,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [],
+      "found": "2026-12-08"
+    },
+    {
+      "video_id": "SWSKy5pqp5E",
+      "title": "GTA 6 - 40+ UNREAL Mechanics & Tips I Wish I Knew Sooner",
+      "url": "https://www.youtube.com/watch?v=SWSKy5pqp5E",
+      "channel": "IceManIsaac",
+      "subscribers": 655000,
+      "views": 353927,
+      "channel_median_views": 58870,
+      "outlier_score": 6.0,
+      "published": "2026-12-05",
+      "duration_min": 34,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [],
+      "found": "2026-12-08"
+    },
+    {
       "video_id": "MJev56gBeTA",
       "title": "4 AM Morning Study Routine | UPSC Aspirant's Day in My Life | Productive Study Vlog 📚",
       "url": "https://www.youtube.com/watch?v=MJev56gBeTA",
@@ -927,6 +1052,45 @@
       "query": "exam season day in my life",
       "chapters": [],
       "found": "2026-12-05"
+    },
+    {
+      "video_id": "Q1KhNhTK-Ho",
+      "title": "Petit Planet - 20 Things I Wish I Knew SOONER!",
+      "url": "https://www.youtube.com/watch?v=Q1KhNhTK-Ho",
+      "channel": "Serrohverse",
+      "subscribers": 26000,
+      "views": 102943,
+      "channel_median_views": 18702,
+      "outlier_score": 5.5,
+      "published": "2026-12-05",
+      "duration_min": 18,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [
+        "0:00 Intro",
+        "0:28 Auto Pick Up",
+        "0:55 Move Your Trees",
+        "2:18 Food Buffs",
+        "3:08 Flower Breeding",
+        "3:55 How to Catch Lobsters",
+        "4:34 Fish and Item Rarity",
+        "5:42 Donate to the Museum",
+        "5:54 How to Make Dough Fast",
+        "6:30 Mushroom Selling",
+        "7:30 Items to Buy Daily",
+        "8:32 Greenmarket and Selling Board",
+        "9:16 Daily Free Hat Trick Magic Ticket",
+        "9:40 Loomix Mart Daily Styles",
+        "10:18 Star Anchors",
+        "10:30 Star Voyage",
+        "10:56 Recruit More Villagers",
+        "12:30 Daily Footprints",
+        "14:00 Earn Luca Jars and Upgrade Luca Arbor",
+        "15:20 Level Up Neighbors",
+        "16:25 StarDash",
+        "16:56 Vignettes Spawn Insects"
+      ],
+      "found": "2026-12-08"
     },
     {
       "video_id": "AtkCBxEnrNE",
@@ -1041,6 +1205,22 @@
       "found": "2026-12-02"
     },
     {
+      "video_id": "16xoJAN7ONY",
+      "title": "I Tested 50 MYTHS in Gilla",
+      "url": "https://www.youtube.com/watch?v=16xoJAN7ONY",
+      "channel": "nachokyle",
+      "subscribers": 583000,
+      "views": 2568413,
+      "channel_median_views": 530296,
+      "outlier_score": 4.8,
+      "published": "2026-11-24",
+      "duration_min": 33,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tested every",
+      "chapters": [],
+      "found": "2026-12-08"
+    },
+    {
       "video_id": "SnTfpp3OpWw",
       "title": "How to Fight Fair in Marriage: 5 Lessons We Learned the Hard Way",
       "url": "https://www.youtube.com/watch?v=SnTfpp3OpWw",
@@ -1137,6 +1317,22 @@
       "found": "2026-12-06"
     },
     {
+      "video_id": "bHDSVowwu5w",
+      "title": "I Tested Pirate Shop Token Clickbait Fortnite Shorts!",
+      "url": "https://www.youtube.com/watch?v=bHDSVowwu5w",
+      "channel": "Ali-A",
+      "subscribers": 19800000,
+      "views": 1095641,
+      "channel_median_views": 259782,
+      "outlier_score": 4.2,
+      "published": "2026-11-04",
+      "duration_min": 23,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tested every",
+      "chapters": [],
+      "found": "2026-12-08"
+    },
+    {
       "video_id": "Og11_s31xpQ",
       "title": "50+ GAME CHANGING MECHANICS I Wish I Knew Sooner in GTA 6",
       "url": "https://www.youtube.com/watch?v=Og11_s31xpQ",
@@ -1168,6 +1364,22 @@
         "29:06 Final Tips"
       ],
       "found": "2026-12-06"
+    },
+    {
+      "video_id": "nVx9oAaxxck",
+      "title": "This Is What An OCD Flare-Up Actually Feels Like.",
+      "url": "https://www.youtube.com/watch?v=nVx9oAaxxck",
+      "channel": "Dr Alex George",
+      "subscribers": 159000,
+      "views": 107579,
+      "channel_median_views": 25924,
+      "outlier_score": 4.1,
+      "published": "2026-11-03",
+      "duration_min": 13,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [],
+      "found": "2026-12-08"
     },
     {
       "video_id": "oDfC9gYQnt0",
@@ -1820,7 +2032,7 @@
       "duration_min": 14,
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "transcript": "transcripts/lb7GDr5XJ6k.txt"
     },
     {
@@ -1838,8 +2050,26 @@
       "duration_min": 57,
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/iNyq9PMynRE.txt"
+    },
+    {
+      "video_id": "Vi1zZ96a4yA",
+      "title": "This Popular Artist Is In Serious Trouble...",
+      "url": "https://www.youtube.com/watch?v=Vi1zZ96a4yA",
+      "channel": "kat 'n chat",
+      "creator": "katnchat",
+      "core_vibe": false,
+      "subscribers": 391000,
+      "views": 138084,
+      "channel_median_views": 53337,
+      "outlier_score": 2.6,
+      "published": "2026-12-05",
+      "duration_min": 36,
+      "chapters": [],
+      "found": "2026-12-08",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/Vi1zZ96a4yA.txt"
     },
     {
       "video_id": "AFCUKa82G-4",
@@ -1856,7 +2086,7 @@
       "duration_min": 52,
       "chapters": [],
       "found": "2026-12-05",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/AFCUKa82G-4.txt"
     },
     {
@@ -1874,7 +2104,7 @@
       "duration_min": 14,
       "chapters": [],
       "found": "2026-12-03",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/BeTF5ChiDoU.txt"
     },
     {
@@ -1892,9 +2122,9 @@
       "duration_min": 20,
       "chapters": [],
       "found": "2026-12-04",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/W9deQmcSWnU.txt"
     }
   ],
-  "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)"
+  "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)"
 }
