@@ -1,0 +1,22 @@
+# I Bought 16 Broken Xboxes for $2,000 - How Many Can I Fix?
+Joey Does Tech | 347,329 views vs usual 39,614 (8.8x) | 51 min | https://www.youtube.com/watch?v=jR1vY2pzQDc
+
+## Transcript
+(unavailable: watch the video itself)
+
+## Top comments (by relevance)
+(64 likes) If you got to the end, you know what to do ☺ Very close to 250,000 subscribers and I can't believe it. If you enjoy this content, please consider hitting the subscribe button, it means a lot - Thank you! 👍
+(214 likes) Hi Joey.. Quick tip that might help in the future for Xbox Series SSD issues - instead of connecting the SSD to a Windows PC, use an Ubuntu environment (like an old laptop or a bootable Ubuntu USB). By default, Windows immediately tries to read the drive's partition table and auto-mount every volume, which can cause the SSD to crash. Ubuntu gives you direct, low-level block access without mounting
+(187 likes) The hdmi port data line hit him with 6767 LoL
+(91 likes) Good work chicken. 🐔
+(26 likes) 18:22 Toxious is an interesting new word, I like it 😂
+(20 likes) This is soul food. Fix8ng the "unfixable" giving countless hours of entertainment to people who can't afford to buy new. Keeping these out of landfill and entertaining so many. This is why I love this channel. Joey you are a true gent and a lovely guy.
+(50 likes) 18:24 The copper has corroded into copper sulphate.
+(4 likes) I think we would all love the script which brought the SSD back to life
+(8 likes) I don't know how you'll do it, but fixing PS5s that were broken by GTA 6 would be amazing. Also for journalism to document what keeps going wrong over and over again
+(4 likes) 26:27 you got lucky that you were able to extract the 1GB partition. You never, ever want to be writing to a bad SSD.
+(2 likes) Watching your videos inspired me to get out the multimeter and diagnose the issue with a Lionel Thomas train set for my kiddo where the motor was silent even though it was receiving 6V at the leads. Ended up opening the DC motor and restored electrical contact by clearing away gear grease that somehow got in there. Saved it from the landfill! Big thanks!
+(7 likes) 6:38 some of the cleanest port connectors I've ever seen dayyuummm Joey!
+(1 likes) 33:00 I’m writing this using Google Translate. Are you aware that data on an SSD can degrade if it’s left without power for a long time? It’s possible the drive enclosure sat idle for so long that the data began to slowly deteriorate, and once power was restored—along with the script you ran—the data returned to its normal state.
+(10 likes) Bring back the line 'welcome ye faces'
+(4 likes) Chicken. Your the type of content creator we need more of. Someone who inspires people to try new skills, try to help fix things in the world, not just take from it. We've lost a lot of this type of outlook in the modern world today and your helping bring it back. Love it.

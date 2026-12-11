@@ -1,45 +1,9 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "pool_days": 7,
-  "new_today": 16,
-  "count": 98,
+  "new_today": 11,
+  "count": 86,
   "outliers": [
-    {
-      "video_id": "8v7UYmVQOJs",
-      "title": "The Old Man at the Bar | Award-Winning Short Film",
-      "url": "https://www.youtube.com/watch?v=8v7UYmVQOJs",
-      "channel": "Alexander Jeffery",
-      "subscribers": 5280,
-      "views": 1521524,
-      "channel_median_views": 1841,
-      "outlier_score": 826.5,
-      "published": "2026-10-24",
-      "duration_min": 12,
-      "topic": "Short film / cinematic",
-      "query": "cinematic short film about life",
-      "chapters": [],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/8v7UYmVQOJs.txt"
-    },
-    {
-      "video_id": "TNQjKMospGA",
-      "title": "What It's Really Like to Be Gay in Russia Today",
-      "url": "https://www.youtube.com/watch?v=TNQjKMospGA",
-      "channel": "Doc of the Day",
-      "subscribers": 66300,
-      "views": 179707,
-      "channel_median_views": 538,
-      "outlier_score": 333.7,
-      "published": "2026-10-31",
-      "duration_min": 56,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "what it's actually like to",
-      "chapters": [],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/TNQjKMospGA.txt"
-    },
     {
       "video_id": "uz27RzR4Ed4",
       "title": "HOW I SPEND MY DAY OFF | Life in Indonesia",
@@ -93,6 +57,24 @@
       "found": "2026-12-10",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Af8tSKqwMoE.txt"
+    },
+    {
+      "video_id": "WXS6tYvBJrY",
+      "title": "What Drugs Are Hardest To Quit - Tier List (Redone)",
+      "url": "https://www.youtube.com/watch?v=WXS6tYvBJrY",
+      "channel": "Lucy Lurch",
+      "subscribers": 37600,
+      "views": 1686492,
+      "channel_median_views": 16255,
+      "outlier_score": 103.8,
+      "published": "2026-12-07",
+      "duration_min": 21,
+      "topic": "Lists and rankings",
+      "query": "tier list",
+      "chapters": [],
+      "found": "2026-12-11",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/WXS6tYvBJrY.txt"
     },
     {
       "video_id": "ltZAzIIN_kE",
@@ -318,24 +300,6 @@
       "transcript": "transcripts/vPgKsjE1cKk.txt"
     },
     {
-      "video_id": "bz2a5jWEyDQ",
-      "title": "Dolly Parton Told the TRUTH About Jimi Hendrix on TV—Jimi Walked On Stage Did The Unexpected",
-      "url": "https://www.youtube.com/watch?v=bz2a5jWEyDQ",
-      "channel": "Jimi Hendrix: Beyond the Blues",
-      "subscribers": 5400,
-      "views": 697792,
-      "channel_median_views": 31050,
-      "outlier_score": 22.5,
-      "published": "2026-10-27",
-      "duration_min": 38,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "the truth about my",
-      "chapters": [],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/bz2a5jWEyDQ.txt"
-    },
-    {
       "video_id": "4XxBiFM0laE",
       "title": "114+ GTA 6 Mechanics You'll Wish You Knew SOONER!",
       "url": "https://www.youtube.com/watch?v=4XxBiFM0laE",
@@ -367,24 +331,6 @@
       "transcript": "transcripts/4XxBiFM0laE.txt"
     },
     {
-      "video_id": "qlitVMib9WE",
-      "title": "THE DARK TRUTH ABOUT UNICORNS",
-      "url": "https://www.youtube.com/watch?v=qlitVMib9WE",
-      "channel": "Clawdius",
-      "subscribers": 5800,
-      "views": 365210,
-      "channel_median_views": 16756,
-      "outlier_score": 21.8,
-      "published": "2026-11-22",
-      "duration_min": 11,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "the truth about my",
-      "chapters": [],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/qlitVMib9WE.txt"
-    },
-    {
       "video_id": "kdEo9I32gys",
       "title": "My Viewers Drive A Car Using My Soundboard...",
       "url": "https://www.youtube.com/watch?v=kdEo9I32gys",
@@ -401,29 +347,6 @@
       "found": "2026-12-06",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/kdEo9I32gys.txt"
-    },
-    {
-      "video_id": "nbGANO7EKB8",
-      "title": "I Played GTA 6 Like a Real Life Civilian",
-      "url": "https://www.youtube.com/watch?v=nbGANO7EKB8",
-      "channel": "Rashaunzy+",
-      "subscribers": 1640,
-      "views": 22538,
-      "channel_median_views": 1176,
-      "outlier_score": 19.2,
-      "published": "2026-12-01",
-      "duration_min": 13,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I tried living like",
-      "chapters": [
-        "0:00 Living in the Keys",
-        "5:25 Starting the day",
-        "6:14 Arrival in Vice City",
-        "8:28 Surviving the chaos"
-      ],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/nbGANO7EKB8.txt"
     },
     {
       "video_id": "c7YhdgQU6zc",
@@ -498,40 +421,6 @@
       "transcript": "transcripts/n1Mds0YH0PY.txt"
     },
     {
-      "video_id": "RUvBl4vH3OQ",
-      "title": "I Built a FREE App CapCut Should Be Scared Of",
-      "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "channel": "Davinci",
-      "subscribers": 85900,
-      "views": 350110,
-      "channel_median_views": 23830,
-      "outlier_score": 14.7,
-      "published": "2026-12-01",
-      "duration_min": 11,
-      "topic": "Programming",
-      "query": "I built an app",
-      "chapters": [
-        "0:00 CapCut vs After Effects: can CapCut do motion design?",
-        "0:47 Why cinematic animation in CapCut is so hard",
-        "1:30 What is Dinoctor? A free CapCut alternative",
-        "2:18 CapCut tutorial: turn a photo into a cinematic scene",
-        "3:42 CapCut keyframes and easing (graph editor)",
-        "4:30 Old paper look and camera push-in in CapCut",
-        "5:42 Text animation and the final CapCut result",
-        "6:00 Dinoctor tutorial: the same scene with a real 3D camera",
-        "6:30 Styles, worlds and background library",
-        "7:30 Camera keyframes in Dinoctor",
-        "8:30 Animate a character: puppet tool vs fit to body",
-        "9:00 Text animation and real lighting in Dinoctor",
-        "9:42 More Dinoctor styles, Claude box and AI tools",
-        "10:24 CapCut vs Dinoctor: side-by-side result",
-        "10:30 Free project files + the Dinoctor YouTube channel"
-      ],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/RUvBl4vH3OQ.txt"
-    },
-    {
       "video_id": "O-T-N6ueD6E",
       "title": "The Reincarnation Truth Nobody Tells You: You've Been Everything | Dolores Cannon",
       "url": "https://www.youtube.com/watch?v=O-T-N6ueD6E",
@@ -552,33 +441,8 @@
         "14:15 Every Race, Every Religion"
       ],
       "found": "2026-12-05",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/O-T-N6ueD6E.txt"
-    },
-    {
-      "video_id": "tlDIuljqDvw",
-      "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
-      "url": "https://www.youtube.com/watch?v=tlDIuljqDvw",
-      "channel": "The Daily Show",
-      "subscribers": 14200000,
-      "views": 5775624,
-      "channel_median_views": 505777,
-      "outlier_score": 11.4,
-      "published": "2026-12-01",
-      "duration_min": 22,
-      "topic": "Trending: Comedy",
-      "query": "trending US / Comedy",
-      "chapters": [
-        "0:00 - Jon Stewart's TDS Welcome",
-        "0:14 - Conservative Media Blames Mamdani for Thanksgiving Parade Cancellation",
-        "2:19 - Turkey Chases Woman in the Suburbs",
-        "3:18 - Aaron Rodgers Appalled by Coach Mike McCarthy",
-        "7:06 - Jensen Huang Reinstated as Nvidia CEO",
-        "12:55 - Jon Breaks Down Why Jensen Huang is Seemingly Untouchable",
-        "14:26 - America's AI Race is Reliant Upon Taiwan",
-        "17:46 - Michael Kosta Weighs in on America's Place in the AI Race"
-      ],
-      "found": "2026-12-04"
     },
     {
       "video_id": "Lq87gJVrV8w",
@@ -594,39 +458,9 @@
       "topic": "Advice from my own experience",
       "query": "lessons I learned the hard way",
       "chapters": [],
-      "found": "2026-12-10"
-    },
-    {
-      "video_id": "7OE4ZG1OXqc",
-      "title": "What NOBODY Tells You About Drones and Camping | FULL DRONE GUIDE With The Antigravity A1",
-      "url": "https://www.youtube.com/watch?v=7OE4ZG1OXqc",
-      "channel": "Camping Gear Guide",
-      "subscribers": 29300,
-      "views": 334752,
-      "channel_median_views": 31407,
-      "outlier_score": 10.7,
-      "published": "2026-11-13",
-      "duration_min": 25,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "things nobody tells you about",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
-      "video_id": "fqHKgPPYwGo",
-      "title": "my straight-A study system for final exams",
-      "url": "https://www.youtube.com/watch?v=fqHKgPPYwGo",
-      "channel": "nallys corner",
-      "subscribers": 28800,
-      "views": 335218,
-      "channel_median_views": 32075,
-      "outlier_score": 10.5,
-      "published": "2026-11-28",
-      "duration_min": 14,
-      "topic": "Day in the life (best performer, double down)",
-      "query": "exam season day in my life",
-      "chapters": [],
-      "found": "2026-12-04"
+      "found": "2026-12-10",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/Lq87gJVrV8w.txt"
     },
     {
       "video_id": "Yi16o6_SPts",
@@ -654,7 +488,9 @@
         "18:49 — your journey is yours",
         "19:38 — to my 18-year-old self"
       ],
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/Yi16o6_SPts.txt"
     },
     {
       "video_id": "vHCsLr9kjqw",
@@ -684,7 +520,9 @@
         "35:02 How Virginia Woolf can inspire change (I'm begging you to start writing)",
         "40:02 Conclusion"
       ],
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/vHCsLr9kjqw.txt"
     },
     {
       "video_id": "jR1vY2pzQDc",
@@ -700,7 +538,25 @@
       "topic": "Trending: Science & Tech",
       "query": "trending GB / Science & Tech",
       "chapters": [],
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/jR1vY2pzQDc.txt"
+    },
+    {
+      "video_id": "SJGmAem-tdk",
+      "title": "I Tested 23 UPDATE EXPERIMENTS in Jujutsu Shenanigans!",
+      "url": "https://www.youtube.com/watch?v=SJGmAem-tdk",
+      "channel": "KTG Gaming",
+      "subscribers": 1620000,
+      "views": 976086,
+      "channel_median_views": 110911,
+      "outlier_score": 8.8,
+      "published": "2026-10-29",
+      "duration_min": 23,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tested every",
+      "chapters": [],
+      "found": "2026-12-11"
     },
     {
       "video_id": "2lx7PZRBYm0",
@@ -735,36 +591,20 @@
       "found": "2026-12-06"
     },
     {
-      "video_id": "d5gt2Ui8rdw",
-      "title": "Hacker WARNS: \"You're Not Prepared For What's Next\"",
-      "url": "https://www.youtube.com/watch?v=d5gt2Ui8rdw",
-      "channel": "The Diary Of A CEO Clips",
-      "subscribers": 3040000,
-      "views": 3321642,
-      "channel_median_views": 434635,
+      "video_id": "gFagvRZnyn8",
+      "title": "What Life in Iran is Actually like 🇮🇷|Iranian family culture",
+      "url": "https://www.youtube.com/watch?v=gFagvRZnyn8",
+      "channel": "MOBIN_FROM_IRAN",
+      "subscribers": 1260,
+      "views": 68155,
+      "channel_median_views": 8949,
       "outlier_score": 7.6,
-      "published": "2026-11-30",
-      "duration_min": 22,
-      "topic": "Trending: Science & Tech",
-      "query": "trending GB / Science & Tech",
+      "published": "2026-11-12",
+      "duration_min": 32,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
       "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
-      "video_id": "o5Q4NWI4UcI",
-      "title": "working 3 jobs in ONE DAY at 22 (send help)",
-      "url": "https://www.youtube.com/watch?v=o5Q4NWI4UcI",
-      "channel": "Archisha Sharma",
-      "subscribers": 9240,
-      "views": 71314,
-      "channel_median_views": 9540,
-      "outlier_score": 7.5,
-      "published": "2026-11-30",
-      "duration_min": 12,
-      "topic": "Day in the life (best performer, double down)",
-      "query": "day in my life studying abroad student",
-      "chapters": [],
-      "found": "2026-12-04"
+      "found": "2026-12-11"
     },
     {
       "video_id": "3w-BRB0_IJc",
@@ -847,35 +687,6 @@
       "found": "2026-12-07"
     },
     {
-      "video_id": "rq_HHz9teYI",
-      "title": "Drum Legend Steve Ferrone Hears \"Bring Me To Life\" For The First Time",
-      "url": "https://www.youtube.com/watch?v=rq_HHz9teYI",
-      "channel": "Drumeo",
-      "subscribers": 5750000,
-      "views": 1393264,
-      "channel_median_views": 210133,
-      "outlier_score": 6.6,
-      "published": "2026-11-25",
-      "duration_min": 15,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I tried it for the first time",
-      "chapters": [
-        "00:00 - Intro",
-        "01:16 - Who Is Steve Ferrone?",
-        "02:12 - The Challenge",
-        "02:42 - First Listen",
-        "03:47 - Initial Thoughts",
-        "04:16 - Steve's Approach To Learning Songs",
-        "05:43 - First Take",
-        "06:49 - Final Take",
-        "10:51 - Revealing The Song",
-        "11:25 - Listening To The Original",
-        "12:12 - Final Thoughts From Steve Ferrone",
-        "13:27 - Reaction From Will Hunt (Evanescence)"
-      ],
-      "found": "2026-12-04"
-    },
-    {
       "video_id": "T3vN2cCA3oA",
       "title": "24 Hours On Omegle With A BADDIE!",
       "url": "https://www.youtube.com/watch?v=T3vN2cCA3oA",
@@ -892,20 +703,20 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "vpv4xpjEsrI",
-      "title": "I followed an NPC in GTA 6 for 24 Hours..",
-      "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI",
-      "channel": "Caylus  ",
-      "subscribers": 21800000,
-      "views": 1655559,
-      "channel_median_views": 267646,
-      "outlier_score": 6.2,
-      "published": "2026-11-24",
-      "duration_min": 18,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I followed a routine for 24 hours",
+      "video_id": "UIPcuxvOD-s",
+      "title": "The Perfect School Morning Routine for Students (Stress-Free & Productive) 🎀📚",
+      "url": "https://www.youtube.com/watch?v=UIPcuxvOD-s",
+      "channel": "Glowvelle",
+      "subscribers": 39100,
+      "views": 104935,
+      "channel_median_views": 16309,
+      "outlier_score": 6.4,
+      "published": "2026-10-29",
+      "duration_min": 15,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "productive day in my life student",
       "chapters": [],
-      "found": "2026-12-04"
+      "found": "2026-12-11"
     },
     {
       "video_id": "mHKAS60adUA",
@@ -922,6 +733,22 @@
       "query": "things I wish I knew earlier",
       "chapters": [],
       "found": "2026-12-08"
+    },
+    {
+      "video_id": "6IxzzqG4Urs",
+      "title": "HOW TO LOSE WEIGHT IN 2027! 🧘🏻‍♀️ How I Lost 100+ LBS, What I Eat, Workouts & Healthy Habits",
+      "url": "https://www.youtube.com/watch?v=6IxzzqG4Urs",
+      "channel": "Amethyst Juliet",
+      "subscribers": 51100,
+      "views": 142176,
+      "channel_median_views": 22787,
+      "outlier_score": 6.2,
+      "published": "2026-11-20",
+      "duration_min": 25,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "day in my life vlog 20s",
+      "chapters": [],
+      "found": "2026-12-11"
     },
     {
       "video_id": "SWSKy5pqp5E",
@@ -1011,38 +838,6 @@
       "found": "2026-12-08"
     },
     {
-      "video_id": "AtkCBxEnrNE",
-      "title": "I Tested Every Gilla VR Amazon Gadget",
-      "url": "https://www.youtube.com/watch?v=AtkCBxEnrNE",
-      "channel": "gusd.b",
-      "subscribers": 171000,
-      "views": 259841,
-      "channel_median_views": 47700,
-      "outlier_score": 5.4,
-      "published": "2026-12-01",
-      "duration_min": 11,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I tested every",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
-      "video_id": "_DFBRiATlJ8",
-      "title": "the adult version of study abroad",
-      "url": "https://www.youtube.com/watch?v=_DFBRiATlJ8",
-      "channel": "Chiara Lucia",
-      "subscribers": 29600,
-      "views": 82496,
-      "channel_median_views": 15636,
-      "outlier_score": 5.3,
-      "published": "2026-11-09",
-      "duration_min": 24,
-      "topic": "Day in the life (best performer, double down)",
-      "query": "day in my life studying abroad student",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
       "video_id": "-zAek1OLVoQ",
       "title": "We Tried Fogo de Chão for the First Time 🥩 (All You Can Eat Brazilian Steakhouse)",
       "url": "https://www.youtube.com/watch?v=-zAek1OLVoQ",
@@ -1057,22 +852,6 @@
       "query": "I tried it for the first time",
       "chapters": [],
       "found": "2026-12-05"
-    },
-    {
-      "video_id": "pDy1iuAIeqw",
-      "title": "Trying To Be Like Jesus In A World That SUCKS",
-      "url": "https://www.youtube.com/watch?v=pDy1iuAIeqw",
-      "channel": "ronxhallvlogs",
-      "subscribers": 5340,
-      "views": 24462,
-      "channel_median_views": 4672,
-      "outlier_score": 5.2,
-      "published": "2026-11-28",
-      "duration_min": 15,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I tried living like",
-      "chapters": [],
-      "found": "2026-12-04"
     },
     {
       "video_id": "jlCGmJ9bGc8",
@@ -1307,22 +1086,6 @@
       "found": "2026-12-05"
     },
     {
-      "video_id": "7tC_S49EtFg",
-      "title": "School Morning Routine At Evermore High ⭐ | Roblox Evermore High",
-      "url": "https://www.youtube.com/watch?v=7tC_S49EtFg",
-      "channel": "Royale Dior",
-      "subscribers": 776000,
-      "views": 30399,
-      "channel_median_views": 7747,
-      "outlier_score": 3.9,
-      "published": "2026-11-21",
-      "duration_min": 25,
-      "topic": "Things I'm into (gym, healthy eating, productivity)",
-      "query": "my morning routine honest",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
       "video_id": "f_EnFGE92Q8",
       "title": "I Tested AI Beds!",
       "url": "https://www.youtube.com/watch?v=f_EnFGE92Q8",
@@ -1389,22 +1152,6 @@
       "found": "2026-12-07"
     },
     {
-      "video_id": "KmWOxuHeRpo",
-      "title": "Part 2 - The truth about my father | Family Confessions | DNA Result | ANGIMAZI UBABA EP22",
-      "url": "https://www.youtube.com/watch?v=KmWOxuHeRpo",
-      "channel": "Blaqlife TV",
-      "subscribers": 621000,
-      "views": 285848,
-      "channel_median_views": 77452,
-      "outlier_score": 3.7,
-      "published": "2026-10-24",
-      "duration_min": 47,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "the truth about my",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
       "video_id": "MjzLFh-ogwE",
       "title": "We Took our Most British Friend to the Most American Places.",
       "url": "https://www.youtube.com/watch?v=MjzLFh-ogwE",
@@ -1435,22 +1182,6 @@
       "query": "I followed a routine for 24 hours",
       "chapters": [],
       "found": "2026-12-07"
-    },
-    {
-      "video_id": "eV9UNbsWCSk",
-      "title": "OG British Highschoolers Try Michelin Star Food for the First Time!",
-      "url": "https://www.youtube.com/watch?v=eV9UNbsWCSk",
-      "channel": "ARMAX",
-      "subscribers": 253000,
-      "views": 733724,
-      "channel_median_views": 212625,
-      "outlier_score": 3.5,
-      "published": "2026-11-23",
-      "duration_min": 12,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I tried it for the first time",
-      "chapters": [],
-      "found": "2026-12-04"
     },
     {
       "video_id": "1QzbHKWGrrw",
@@ -1555,6 +1286,30 @@
       "found": "2026-12-10"
     },
     {
+      "video_id": "ke9gJ8L7_a0",
+      "title": "What It’s Really Like to Work in -62°C | Yakutia Daily Life",
+      "url": "https://www.youtube.com/watch?v=ke9gJ8L7_a0",
+      "channel": "Unknown Yakutia ",
+      "subscribers": 15100,
+      "views": 165304,
+      "channel_median_views": 48070,
+      "outlier_score": 3.4,
+      "published": "2026-12-05",
+      "duration_min": 14,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [
+        "0:00 Life in extreme cold",
+        "1:51 Boon Market logistics",
+        "4:19 Equipment and maintenance",
+        "5:10 Customer demand for delivery",
+        "8:05 Daily operations and risks",
+        "9:49 Battery care and endurance",
+        "12:14 Shift completion"
+      ],
+      "found": "2026-12-11"
+    },
+    {
       "video_id": "RBKN2MnMNbU",
       "title": "College Diaries 📚 productive days in my life, studying, gym, adulting..?",
       "url": "https://www.youtube.com/watch?v=RBKN2MnMNbU",
@@ -1642,6 +1397,51 @@
       "query": "week in my life university student",
       "chapters": [],
       "found": "2026-12-10"
+    },
+    {
+      "video_id": "CLrQjS1II58",
+      "title": "The SCHOOL GLOW UP 😱🔥 Nobody Tells You About...",
+      "url": "https://www.youtube.com/watch?v=CLrQjS1II58",
+      "channel": "Makeover",
+      "subscribers": 42700,
+      "views": 127565,
+      "channel_median_views": 39999,
+      "outlier_score": 3.2,
+      "published": "2026-11-15",
+      "duration_min": 12,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "things nobody tells you about",
+      "chapters": [],
+      "found": "2026-12-11"
+    },
+    {
+      "video_id": "aSYzO2FGMpU",
+      "title": "I Built a 3D Smart Home App with Claude Code, Then Let My Team In",
+      "url": "https://www.youtube.com/watch?v=aSYzO2FGMpU",
+      "channel": "DesignCode",
+      "subscribers": 350000,
+      "views": 28501,
+      "channel_median_views": 8788,
+      "outlier_score": 3.2,
+      "published": "2026-12-07",
+      "duration_min": 28,
+      "topic": "Programming",
+      "query": "I built an app",
+      "chapters": [
+        "0:00 What did I build?",
+        "0:56 What is Base Code?",
+        "1:24 Who am I, and what are the steps?",
+        "2:50 Step 1: How do you start an app like this?",
+        "7:45 Step 2: How do you build a home in 3D?",
+        "13:41 Step 3: How does it become a Mac app?",
+        "16:52 How do I run Claude Code?",
+        "17:48 Step 4: Can it control a real device?",
+        "20:43 Step 5: Where does the code live?",
+        "22:41 How does my team change it with Base Code?",
+        "24:59 Who decides what ships?",
+        "26:29 Where does Base Code fit, and how do you start?"
+      ],
+      "found": "2026-12-11"
     },
     {
       "video_id": "mceQ46kJzRI",
@@ -1778,52 +1578,27 @@
       "found": "2026-12-10"
     },
     {
-      "video_id": "daOU0SqqeSQ",
-      "title": "I Tested Every Way to BREAK Rivals..",
-      "url": "https://www.youtube.com/watch?v=daOU0SqqeSQ",
-      "channel": "Stefan",
-      "subscribers": 579000,
-      "views": 448656,
-      "channel_median_views": 148507,
-      "outlier_score": 3.0,
-      "published": "2026-11-06",
-      "duration_min": 22,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I tested every",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
-      "video_id": "5K2tjP2kEmQ",
-      "title": "The Walmart Oven Death Rabbit Hole",
-      "url": "https://www.youtube.com/watch?v=5K2tjP2kEmQ",
-      "channel": "Point Raven",
-      "subscribers": 30900,
-      "views": 174595,
-      "channel_median_views": 57556,
-      "outlier_score": 3.0,
-      "published": "2026-11-28",
-      "duration_min": 10,
-      "topic": "PC-only (facecam + screen, under 2h to record)",
-      "query": "internet rabbit hole",
-      "chapters": [],
-      "found": "2026-12-04"
-    },
-    {
-      "video_id": "yTAkNKexSkY",
-      "title": "I Pretended to Be a ZEPETO KDRAMA Girl in Brookhaven TO CATCH ODERS! 💕",
-      "url": "https://www.youtube.com/watch?v=yTAkNKexSkY",
-      "channel": "OKEH Gaming TV",
-      "subscribers": 7490000,
-      "views": 696334,
-      "channel_median_views": 230229,
-      "outlier_score": 3.0,
-      "published": "2026-10-31",
-      "duration_min": 34,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I pretended to be",
-      "chapters": [],
-      "found": "2026-12-04"
+      "video_id": "0WktQQCtDOs",
+      "title": "How La Bola Negra Reconstructs History",
+      "url": "https://www.youtube.com/watch?v=0WktQQCtDOs",
+      "channel": "Midnight Showing",
+      "subscribers": 7320,
+      "views": 99716,
+      "channel_median_views": 32609,
+      "outlier_score": 3.1,
+      "published": "2026-11-11",
+      "duration_min": 12,
+      "topic": "Short film / cinematic",
+      "query": "personal video essay",
+      "chapters": [
+        "0:00 - Introduction: Lorca as the Jumping Off Point",
+        "2:02 - The Personal Narrative Behind It",
+        "3:57 - Flow & War Movie Convention",
+        "5:14 - This is a Film about Belonging",
+        "7:06 - The Stunning Visuals",
+        "8:59 - Outro"
+      ],
+      "found": "2026-12-11"
     },
     {
       "video_id": "ehTp6Og2BMM",
@@ -1920,27 +1695,25 @@
       "query": "trending GB / People & Blogs",
       "chapters": [],
       "found": "2026-12-10"
+    },
+    {
+      "video_id": "mr5zXS4WD5U",
+      "title": "We Went To See Josh & Freya! | Vlogmas #6",
+      "url": "https://www.youtube.com/watch?v=mr5zXS4WD5U",
+      "channel": "Talia Mar but she vlogs",
+      "subscribers": 27000,
+      "views": 386066,
+      "channel_median_views": 127546,
+      "outlier_score": 3.0,
+      "published": "2026-12-06",
+      "duration_min": 39,
+      "topic": "Trending: People & Blogs",
+      "query": "trending GB / People & Blogs",
+      "chapters": [],
+      "found": "2026-12-11"
     }
   ],
   "creator_outliers": [
-    {
-      "video_id": "iNyq9PMynRE",
-      "title": "Artist's Hand Cam Cracked The Internet Up...",
-      "url": "https://www.youtube.com/watch?v=iNyq9PMynRE",
-      "channel": "kat 'n chat",
-      "creator": "katnchat",
-      "core_vibe": false,
-      "subscribers": 389000,
-      "views": 209589,
-      "channel_median_views": 45973,
-      "outlier_score": 4.6,
-      "published": "2026-12-01",
-      "duration_min": 57,
-      "chapters": [],
-      "found": "2026-12-04",
-      "transcript_error": "RequestBlocked",
-      "transcript": "transcripts/iNyq9PMynRE.txt"
-    },
     {
       "video_id": "Vi1zZ96a4yA",
       "title": "This Popular Artist Is In Serious Trouble...",
@@ -1956,7 +1729,7 @@
       "duration_min": 36,
       "chapters": [],
       "found": "2026-12-08",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked",
       "transcript": "transcripts/Vi1zZ96a4yA.txt"
     },
     {
@@ -1978,22 +1751,22 @@
       "transcript": "transcripts/AFCUKa82G-4.txt"
     },
     {
-      "video_id": "W9deQmcSWnU",
-      "title": "Vistaprint Is LYING To Us…",
-      "url": "https://www.youtube.com/watch?v=W9deQmcSWnU",
+      "video_id": "RIEH2L1I2a8",
+      "title": "Something Isn't Right With These Art Commissions...",
+      "url": "https://www.youtube.com/watch?v=RIEH2L1I2a8",
       "channel": "kat 'n chat",
       "creator": "katnchat",
       "core_vibe": false,
-      "subscribers": 389000,
-      "views": 73159,
-      "channel_median_views": 45973,
+      "subscribers": 392000,
+      "views": 104529,
+      "channel_median_views": 64796,
       "outlier_score": 1.6,
-      "published": "2026-11-23",
+      "published": "2026-12-07",
       "duration_min": 20,
       "chapters": [],
-      "found": "2026-12-04",
+      "found": "2026-12-11",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/W9deQmcSWnU.txt"
+      "transcript": "transcripts/RIEH2L1I2a8.txt"
     }
   ],
   "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)"
