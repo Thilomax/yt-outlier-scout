@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "pool_days": 7,
-  "new_today": 20,
-  "count": 80,
+  "new_today": 16,
+  "count": 96,
   "outliers": [
     {
       "video_id": "4g0JCADkCQk",
@@ -21,6 +21,47 @@
       "found": "2026-12-13",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/4g0JCADkCQk.txt"
+    },
+    {
+      "video_id": "mnhlj3AT1Fc",
+      "title": "I Followed a Random NPC for 24 Hours in GTA 6… She Gave Me a Secret Quest",
+      "url": "https://www.youtube.com/watch?v=mnhlj3AT1Fc",
+      "channel": "RUSH PLAY",
+      "subscribers": 254000,
+      "views": 336151,
+      "channel_median_views": 2212,
+      "outlier_score": 151.9,
+      "published": "2026-12-12",
+      "duration_min": 15,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I followed a routine for 24 hours",
+      "chapters": [
+        "00:00 The stranger in the black cap",
+        "00:18 Picking one NPC on Vice Beach",
+        "01:15 Leaving the beach after dark",
+        "01:39 The can and the night bus",
+        "02:36 Just one stop?",
+        "03:05 Back on the sand at sunrise",
+        "04:09 A shortcut through the hotel",
+        "04:57 The pool bar",
+        "05:28 Remember this green lounger",
+        "06:12 The vape and the same seat",
+        "06:44 A detour to the beach",
+        "07:08 The bag beside the pink chair",
+        "07:41 Back to the hotel",
+        "08:06 Her third visit to the lounger",
+        "08:40 Stuck at the bar",
+        "08:54 24 hours down",
+        "09:12 Midnight and a cigarette",
+        "10:52 A message to Lucia",
+        "11:26 The timed robbery marker",
+        "11:42 Up to the eighth floor",
+        "11:56 Inside Room 811",
+        "14:35 The final haul"
+      ],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/mnhlj3AT1Fc.txt"
     },
     {
       "video_id": "Af8tSKqwMoE",
@@ -77,6 +118,24 @@
       "transcript": "transcripts/WXS6tYvBJrY.txt"
     },
     {
+      "video_id": "N7l8Ai2Yz6s",
+      "title": "How social media quietly rewires your morals | animated video essay",
+      "url": "https://www.youtube.com/watch?v=N7l8Ai2Yz6s",
+      "channel": "Steve Adams",
+      "subscribers": 3570,
+      "views": 239420,
+      "channel_median_views": 2350,
+      "outlier_score": 101.9,
+      "published": "2026-11-17",
+      "duration_min": 8,
+      "topic": "Short film / cinematic",
+      "query": "personal video essay",
+      "chapters": [],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/N7l8Ai2Yz6s.txt"
+    },
+    {
       "video_id": "0E-5vdlgRxE",
       "title": "I wasted my 20s... here's my advice",
       "url": "https://www.youtube.com/watch?v=0E-5vdlgRxE",
@@ -102,6 +161,24 @@
       "found": "2026-12-13",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0E-5vdlgRxE.txt"
+    },
+    {
+      "video_id": "v1kmGPeSN7Y",
+      "title": "Ranking EVERY MONSTER in Gilla VR",
+      "url": "https://www.youtube.com/watch?v=v1kmGPeSN7Y",
+      "channel": "JavaVR",
+      "subscribers": 4170,
+      "views": 396312,
+      "channel_median_views": 4354,
+      "outlier_score": 91.0,
+      "published": "2026-12-11",
+      "duration_min": 9,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/v1kmGPeSN7Y.txt"
     },
     {
       "video_id": "mRDPhufpWa4",
@@ -221,6 +298,41 @@
       "found": "2026-12-12",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/gKt-u6hhQS4.txt"
+    },
+    {
+      "video_id": "s7px-x5P5Eg",
+      "title": "Every American House Style Ranked From Worst to Best",
+      "url": "https://www.youtube.com/watch?v=s7px-x5P5Eg",
+      "channel": "Gable Theory",
+      "subscribers": 1330,
+      "views": 682701,
+      "channel_median_views": 18225,
+      "outlier_score": 37.5,
+      "published": "2026-11-29",
+      "duration_min": 11,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [
+        "0:00 How the ranking works",
+        "0:20 #12 Split-Level",
+        "1:13 #11 McMansion",
+        "2:03 #10 Victorian",
+        "2:53 #9 Ranch",
+        "3:42 #8 Mediterranean (Spanish Revival)",
+        "4:28 #7 Tudor",
+        "5:08 #6 Cape Cod",
+        "5:54 #5 Colonial",
+        "6:37 The pattern behind the list",
+        "6:57 #4 Mid-Century Modern",
+        "7:48 #3 Farmhouse",
+        "8:29 #2 Prairie",
+        "9:16 #1 Craftsman",
+        "10:17 Why we stopped building it",
+        "10:45 The full ranking"
+      ],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/s7px-x5P5Eg.txt"
     },
     {
       "video_id": "O1cB5rMbbPY",
@@ -395,6 +507,35 @@
       "transcript": "transcripts/uo2OTB7A82Y.txt"
     },
     {
+      "video_id": "m9wd6lR7mJ0",
+      "title": "Every Way to Power Your Home in a Long Term Blackout (Ranked)",
+      "url": "https://www.youtube.com/watch?v=m9wd6lR7mJ0",
+      "channel": "The Ready Life",
+      "subscribers": 109000,
+      "views": 614539,
+      "channel_median_views": 27764,
+      "outlier_score": 22.1,
+      "published": "2026-11-20",
+      "duration_min": 31,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [
+        "00:00 Will Your Backup Power Last a 2-Week Blackout?",
+        "00:46 F Tier: Flashlights, Power Banks and Small Power Stations",
+        "02:36 D Tier: Adding Portable Solar Power",
+        "06:19 C Tier: Power Stations and Generators That Run Dry",
+        "09:56 Whole-Home Battery Backup Like Tesla Powerwall",
+        "13:09 B Tier: Generator Fuel Storage for 2 Weeks",
+        "15:46 Using Your Car as a Generator With an Alternator Charger",
+        "19:54 A Tier: Battery, Generator and Solar Combined",
+        "23:49 A+ Tier: Our Off-Grid Solar Power System",
+        "27:46 Find Your Tier With a Power Down Walk Through"
+      ],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/m9wd6lR7mJ0.txt"
+    },
+    {
       "video_id": "tPO8_mT-JbU",
       "title": "10 Things I Can Do Living in England (I NEVER Could Living in America)",
       "url": "https://www.youtube.com/watch?v=tPO8_mT-JbU",
@@ -417,6 +558,48 @@
       "found": "2026-12-14",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/tPO8_mT-JbU.txt"
+    },
+    {
+      "video_id": "0oFYp77_r18",
+      "title": "The Psychology of Becoming a Man Nobody Can Walk All Over! | Jordan Peterson",
+      "url": "https://www.youtube.com/watch?v=0oFYp77_r18",
+      "channel": "Hera",
+      "subscribers": 1000,
+      "views": 54594,
+      "channel_median_views": 2654,
+      "outlier_score": 20.6,
+      "published": "2026-11-18",
+      "duration_min": 10,
+      "topic": "Short film / cinematic",
+      "query": "personal video essay",
+      "chapters": [
+        "0:00 Intro",
+        "0:54 The word no",
+        "3:18 The fine line",
+        "4:28 Harmless is not good",
+        "6:56 Fierce, but aimed"
+      ],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/0oFYp77_r18.txt"
+    },
+    {
+      "video_id": "VJX8jTOx16A",
+      "title": "All 28 Avengers Ranked From Weakest to Strongest! (Before Avengers: Doomsday)",
+      "url": "https://www.youtube.com/watch?v=VJX8jTOx16A",
+      "channel": "DanCo",
+      "subscribers": 595000,
+      "views": 479765,
+      "channel_median_views": 25825,
+      "outlier_score": 18.6,
+      "published": "2026-11-30",
+      "duration_min": 26,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [],
+      "found": "2026-12-16",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/VJX8jTOx16A.txt"
     },
     {
       "video_id": "lFZiGKVQAko",
@@ -471,6 +654,39 @@
       "found": "2026-12-10",
       "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/frtu4yMZYyk.txt"
+    },
+    {
+      "video_id": "WiQiPFEy-b4",
+      "title": "Drive Design Tier List Ranked by Testing",
+      "url": "https://www.youtube.com/watch?v=WiQiPFEy-b4",
+      "channel": "Torque Test Channel",
+      "subscribers": 640000,
+      "views": 4351357,
+      "channel_median_views": 303534,
+      "outlier_score": 14.3,
+      "published": "2026-09-04",
+      "duration_min": 19,
+      "topic": "Lists and rankings",
+      "query": "tier list",
+      "chapters": [
+        "0:00 Internal hex",
+        "1:50 Phillips",
+        "2:57 Flathead",
+        "4:38 Robertson",
+        "5:33 Whats Tri-Wing?",
+        "6:25 Torx",
+        "7:16 Torx +",
+        "9:08 #10 Internal hex",
+        "9:45 #10 Phillips",
+        "10:53 #10 Pozidrive",
+        "11:43 #10 JIS",
+        "12:35 #10 Robertson",
+        "14:34 #10 Tri-Wing",
+        "15:28 #10 Torx",
+        "16:07 #10 Torx +",
+        "16:25 #10 Tamper Torx"
+      ],
+      "found": "2026-12-16"
     },
     {
       "video_id": "weuxxBeuBQI",
@@ -650,6 +866,22 @@
       "transcript": "transcripts/s1vpYv76Dvk.txt"
     },
     {
+      "video_id": "9XQnLhN_Em0",
+      "title": "Recovery Methods Tier List (for building muscle)",
+      "url": "https://www.youtube.com/watch?v=9XQnLhN_Em0",
+      "channel": "trainer winny",
+      "subscribers": 946000,
+      "views": 1771706,
+      "channel_median_views": 166943,
+      "outlier_score": 10.6,
+      "published": "2026-02-21",
+      "duration_min": 9,
+      "topic": "Lists and rankings",
+      "query": "tier list",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "QnnAf-wMj5w",
       "title": "Is GAOKAO really the hardest exam? A day in my life at a chinese high school🫡",
       "url": "https://www.youtube.com/watch?v=QnnAf-wMj5w",
@@ -722,6 +954,22 @@
         "21:58 - Jon Stewart Questions the Importance of the AI Race"
       ],
       "found": "2026-12-12"
+    },
+    {
+      "video_id": "8zdKQM1w39I",
+      "title": "10 Most Dangerous Places in KwaZulu-Natal Nobody Tells You About",
+      "url": "https://www.youtube.com/watch?v=8zdKQM1w39I",
+      "channel": "South African Adventurer",
+      "subscribers": 2090,
+      "views": 83983,
+      "channel_median_views": 10012,
+      "outlier_score": 8.4,
+      "published": "2026-12-08",
+      "duration_min": 32,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "things nobody tells you about",
+      "chapters": [],
+      "found": "2026-12-16"
     },
     {
       "video_id": "eOpGjjjeJNE",
@@ -920,6 +1168,22 @@
       "found": "2026-12-13"
     },
     {
+      "video_id": "LBYQhfL17BU",
+      "title": "Every DreamWorks Villain Ranked By How Well They're Written",
+      "url": "https://www.youtube.com/watch?v=LBYQhfL17BU",
+      "channel": "Toon",
+      "subscribers": 175000,
+      "views": 761479,
+      "channel_median_views": 125429,
+      "outlier_score": 6.1,
+      "published": "2026-12-11",
+      "duration_min": 28,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "k1qfVfLi2KM",
       "title": "Getting EVERYTHING Ready for Our Gender Reveal!🩷💙",
       "url": "https://www.youtube.com/watch?v=k1qfVfLi2KM",
@@ -1044,6 +1308,40 @@
         "47:11 Jay reads a letter from Will"
       ],
       "found": "2026-12-10"
+    },
+    {
+      "video_id": "OUAYuTEdAbM",
+      "title": "Path of Exile 2 (1.0) Beginner's Guide | 10 Things I Wish I Knew",
+      "url": "https://www.youtube.com/watch?v=OUAYuTEdAbM",
+      "channel": "Mobalytics",
+      "subscribers": 243000,
+      "views": 334804,
+      "channel_median_views": 71121,
+      "outlier_score": 4.7,
+      "published": "2026-12-12",
+      "duration_min": 22,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [
+        "00:00 Intro",
+        "00:47 PoE 2 Basics",
+        "00:58 Your Class Doesn't Lock Skills",
+        "02:10 Skill Tree & Tooltips",
+        "03:39 Dodge Roll & Sprint",
+        "04:09 Martial vs Caster Weapons",
+        "05:21 Key Early Stats",
+        "06:57 The Campaign",
+        "08:02 Build Options",
+        "09:00 Gear Updates & Vendors",
+        "10:09 Elemental Resistances",
+        "11:09 Defensive Layers",
+        "12:46 Charms & Flasks",
+        "13:38 Campaign Passives & Buffs",
+        "15:03 Currencies Explained",
+        "17:32 Don't Waste your Gold",
+        "19:09 Quality of Life Tips"
+      ],
+      "found": "2026-12-16"
     },
     {
       "video_id": "K92rFCjzSVk",
@@ -1228,6 +1526,22 @@
       "found": "2026-12-15"
     },
     {
+      "video_id": "LU-aPdHkycY",
+      "title": "We're Having Another Baby!",
+      "url": "https://www.youtube.com/watch?v=LU-aPdHkycY",
+      "channel": "Keeley",
+      "subscribers": 3370000,
+      "views": 469809,
+      "channel_median_views": 123233,
+      "outlier_score": 3.8,
+      "published": "2026-12-12",
+      "duration_min": 18,
+      "topic": "Trending: People & Blogs",
+      "query": "trending US / People & Blogs",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "1v5RtGniktI",
       "title": "If You Want to Study Less and Score Higher, Watch This Video",
       "url": "https://www.youtube.com/watch?v=1v5RtGniktI",
@@ -1280,6 +1594,22 @@
         "16:05 revocable transfer on death deed"
       ],
       "found": "2026-12-14"
+    },
+    {
+      "video_id": "fm38ebsu7lU",
+      "title": "PRODUCTUVE HIGH SCHOOL DIML ☃️❄️🌟☕️ || *Vlogmas day 8 *exam season ",
+      "url": "https://www.youtube.com/watch?v=fm38ebsu7lU",
+      "channel": "Peyton",
+      "subscribers": 10300,
+      "views": 17323,
+      "channel_median_views": 4645,
+      "outlier_score": 3.7,
+      "published": "2026-12-09",
+      "duration_min": 13,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "exam season day in my life",
+      "chapters": [],
+      "found": "2026-12-16"
     },
     {
       "video_id": "vdUY6rEZ7QQ",
@@ -1435,6 +1765,22 @@
       "found": "2026-12-13"
     },
     {
+      "video_id": "GiFEdSnF55k",
+      "title": "I Tested Every Annoying Loadout in Rivals",
+      "url": "https://www.youtube.com/watch?v=GiFEdSnF55k",
+      "channel": "KaiAim",
+      "subscribers": 135000,
+      "views": 424244,
+      "channel_median_views": 126805,
+      "outlier_score": 3.3,
+      "published": "2026-11-12",
+      "duration_min": 19,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tested every",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "polTftWSlhA",
       "title": "A week in my life as a university student & content creator📚📷",
       "url": "https://www.youtube.com/watch?v=polTftWSlhA",
@@ -1494,6 +1840,22 @@
         "26:29 Where does Base Code fit, and how do you start?"
       ],
       "found": "2026-12-11"
+    },
+    {
+      "video_id": "2bvCmAVWHwE",
+      "title": "NEW Rogue-Like GRIMKEEP Is Actually Amazing",
+      "url": "https://www.youtube.com/watch?v=2bvCmAVWHwE",
+      "channel": "MythyMoo",
+      "subscribers": 643000,
+      "views": 124914,
+      "channel_median_views": 39302,
+      "outlier_score": 3.2,
+      "published": "2026-11-30",
+      "duration_min": 38,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [],
+      "found": "2026-12-16"
     },
     {
       "video_id": "3Fn7n39hS5c",
