@@ -20766,16 +20766,18 @@
    "searches": {
     "I tried it for the first time": {
      "returned": 50,
-     "new": 38,
-     "outliers": 0,
-     "examples": []
-    },
-    "what it's actually like to": {
-     "returned": 50,
      "new": 37,
      "outliers": 1,
      "examples": [
-      "NEW Rogue-Like GRIMKEEP Is Actually Amazing (3.2x)"
+      "Canadian Church Try WHOLE LECHON for the First Time! (5.3x)"
+     ]
+    },
+    "what it's actually like to": {
+     "returned": 50,
+     "new": 38,
+     "outliers": 1,
+     "examples": [
+      "What Being Dead Forever Is Really Like (309.6x)"
      ]
     },
     "I spent a day as": {
@@ -20787,10 +20789,8 @@
     "I tested every": {
      "returned": 50,
      "new": 40,
-     "outliers": 1,
-     "examples": [
-      "I Tested Every Annoying Loadout in Rivals (3.3x)"
-     ]
+     "outliers": 0,
+     "examples": []
     },
     "the truth about my": {
      "returned": 50,
@@ -20800,15 +20800,13 @@
     },
     "things nobody tells you about": {
      "returned": 50,
-     "new": 26,
-     "outliers": 1,
-     "examples": [
-      "10 Most Dangerous Places in KwaZulu-Natal Nobody Tells You About (8.4x)"
-     ]
+     "new": 25,
+     "outliers": 0,
+     "examples": []
     },
     "I did the thing everyone told me not to": {
-     "returned": 17,
-     "new": 17,
+     "returned": 18,
+     "new": 18,
      "outliers": 0,
      "examples": []
     },
@@ -20819,10 +20817,12 @@
      "examples": []
     },
     "realistic day in my life computer science student": {
-     "returned": 42,
-     "new": 40,
-     "outliers": 0,
-     "examples": []
+     "returned": 41,
+     "new": 39,
+     "outliers": 1,
+     "examples": [
+      "Day in the Life of a Google Senior Software Engineer (6.6x)"
+     ]
     },
     "day in the life cs student europe": {
      "returned": 2,
@@ -20832,19 +20832,19 @@
     },
     "productive day in my life student": {
      "returned": 50,
-     "new": 43,
+     "new": 44,
      "outliers": 0,
      "examples": []
     },
     "day in my life vlog 20s": {
-     "returned": 49,
-     "new": 49,
+     "returned": 50,
+     "new": 50,
      "outliers": 0,
      "examples": []
     },
     "day in my life gym and studying": {
      "returned": 50,
-     "new": 42,
+     "new": 41,
      "outliers": 0,
      "examples": []
     },
@@ -20868,33 +20868,31 @@
     },
     "a normal day in my life college student": {
      "returned": 50,
-     "new": 46,
+     "new": 47,
      "outliers": 0,
      "examples": []
     },
     "exam season day in my life": {
      "returned": 50,
      "new": 42,
-     "outliers": 1,
-     "examples": [
-      "PRODUCTUVE HIGH SCHOOL DIML ☃️❄️🌟☕️ || *Vlogmas day 8 *exam season  (3.7x)"
-     ]
+     "outliers": 0,
+     "examples": []
     },
     "I tried coding a game in one hour": {
-     "returned": 11,
+     "returned": 12,
      "new": 10,
      "outliers": 0,
      "examples": []
     },
     "exploring weird websites": {
-     "returned": 26,
-     "new": 26,
+     "returned": 27,
+     "new": 27,
      "outliers": 0,
      "examples": []
     },
     "trying cool apps you didn't know existed": {
-     "returned": 8,
-     "new": 6,
+     "returned": 10,
+     "new": 8,
      "outliers": 0,
      "examples": []
     },
@@ -20935,10 +20933,12 @@
      "examples": []
     },
     "I copied a youtuber until he noticed me": {
-     "returned": 12,
-     "new": 12,
-     "outliers": 0,
-     "examples": []
+     "returned": 13,
+     "new": 13,
+     "outliers": 1,
+     "examples": [
+      "I Copied His Story Until He Noticed.. (3.2x)"
+     ]
     },
     "I spent 24 hours doing": {
      "returned": 50,
@@ -20949,8 +20949,10 @@
     "I tried living like": {
      "returned": 50,
      "new": 48,
-     "outliers": 0,
-     "examples": []
+     "outliers": 1,
+     "examples": [
+      "We Dressed Like a 1980s Couple for a Month (7.2x)"
+     ]
     },
     "I pretended to be": {
      "returned": 50,
@@ -20959,24 +20961,24 @@
      "examples": []
     },
     "I followed a routine for 24 hours": {
-     "returned": 41,
-     "new": 39,
-     "outliers": 1,
-     "examples": [
-      "I Followed a Random NPC for 24 Hours in GTA 6… She Gave Me a Secret Quest (151.9x)"
-     ]
+     "returned": 45,
+     "new": 41,
+     "outliers": 0,
+     "examples": []
     },
     "learning to code journey": {
      "returned": 50,
-     "new": 47,
+     "new": 48,
      "outliers": 0,
      "examples": []
     },
     "I built an app": {
      "returned": 50,
-     "new": 42,
-     "outliers": 0,
-     "examples": []
+     "new": 43,
+     "outliers": 1,
+     "examples": [
+      "How I Built It: $20K/Month Mobile App (3.1x)"
+     ]
     },
     "coding vlog": {
      "returned": 50,
@@ -20985,8 +20987,8 @@
      "examples": []
     },
     "first year computer science student honest": {
-     "returned": 14,
-     "new": 14,
+     "returned": 15,
+     "new": 15,
      "outliers": 0,
      "examples": []
     },
@@ -20998,7 +21000,7 @@
     },
     "university student routine": {
      "returned": 50,
-     "new": 49,
+     "new": 50,
      "outliers": 0,
      "examples": []
     },
@@ -21015,8 +21017,8 @@
      "examples": []
     },
     "what I learned in my first year of university": {
-     "returned": 10,
-     "new": 10,
+     "returned": 11,
+     "new": 11,
      "outliers": 0,
      "examples": []
     },
@@ -21034,7 +21036,7 @@
     },
     "my morning routine honest": {
      "returned": 50,
-     "new": 49,
+     "new": 50,
      "outliers": 0,
      "examples": []
     },
@@ -21046,12 +21048,9 @@
     },
     "personal video essay": {
      "returned": 50,
-     "new": 41,
-     "outliers": 2,
-     "examples": [
-      "How social media quietly rewires your morals | animated video essay (101.9x)",
-      "The Psychology of Becoming a Man Nobody Can Walk All Over! | Jordan Peterson (20.6x)"
-     ]
+     "new": 40,
+     "outliers": 0,
+     "examples": []
     },
     "short film about growing up": {
      "returned": 50,
@@ -21061,38 +21060,29 @@
     },
     "things I wish I knew earlier": {
      "returned": 50,
-     "new": 36,
+     "new": 34,
      "outliers": 1,
      "examples": [
-      "Path of Exile 2 (1.0) Beginner's Guide | 10 Things I Wish I Knew (4.7x)"
+      "5 Things I Wish I Had Known Before Jumping Into Season 16 (Diablo 4) (3.1x)"
      ]
     },
     "I ranked every": {
      "returned": 50,
-     "new": 46,
-     "outliers": 5,
-     "examples": [
-      "Ranking EVERY MONSTER in Gilla VR (91.0x)",
-      "Every American House Style Ranked From Worst to Best (37.5x)",
-      "Every Way to Power Your Home in a Long Term Blackout (Ranked) (22.1x)"
-     ]
+     "new": 45,
+     "outliers": 0,
+     "examples": []
     },
     "tier list": {
      "returned": 50,
      "new": 48,
-     "outliers": 2,
-     "examples": [
-      "Drive Design Tier List Ranked by Testing (14.3x)",
-      "Recovery Methods Tier List (for building muscle) (10.6x)"
-     ]
+     "outliers": 0,
+     "examples": []
     },
     "trending US / People & Blogs": {
      "returned": 50,
-     "new": 50,
-     "outliers": 1,
-     "examples": [
-      "We're Having Another Baby! (3.8x)"
-     ]
+     "new": 49,
+     "outliers": 0,
+     "examples": []
     },
     "trending US / Comedy": {
      "returned": 50,
@@ -21126,7 +21116,7 @@
     },
     "trending GB / People & Blogs": {
      "returned": 50,
-     "new": 49,
+     "new": 48,
      "outliers": 0,
      "examples": []
     },

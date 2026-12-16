@@ -1,9 +1,35 @@
 {
   "generated": "2026-12-16",
   "pool_days": 7,
-  "new_today": 16,
-  "count": 96,
+  "new_today": 9,
+  "count": 103,
   "outliers": [
+    {
+      "video_id": "1DowPvJ3yH4",
+      "title": "What Being Dead Forever Is Really Like",
+      "url": "https://www.youtube.com/watch?v=1DowPvJ3yH4",
+      "channel": "Quillwonder",
+      "subscribers": 1670,
+      "views": 190068,
+      "channel_median_views": 614,
+      "outlier_score": 309.6,
+      "published": "2026-12-12",
+      "duration_min": 11,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [
+        "0:00 14 dead for every one of us",
+        "0:57 Being dead forever",
+        "1:11 Part One: The Blind Spot",
+        "2:40 Part Two: The Mirror",
+        "4:23 Part Three: The Strange Aftermath",
+        "7:00 Part Four: The Hidden Engine",
+        "8:26 Part Five: The Crack of Light"
+      ],
+      "found": "2026-12-16",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/1DowPvJ3yH4.txt"
+    },
     {
       "video_id": "4g0JCADkCQk",
       "title": "No, AI Won't Just Kill Us; It's Actually Much Worse | AI Scientist",
@@ -19,7 +45,7 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-13",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/4g0JCADkCQk.txt"
     },
     {
@@ -60,7 +86,7 @@
         "14:35 The final haul"
       ],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/mnhlj3AT1Fc.txt"
     },
     {
@@ -78,7 +104,7 @@
       "query": "things nobody tells you about",
       "chapters": [],
       "found": "2026-12-10",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Af8tSKqwMoE.txt"
     },
     {
@@ -96,7 +122,7 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/iA0HyNT-QAQ.txt"
     },
     {
@@ -114,7 +140,7 @@
       "query": "tier list",
       "chapters": [],
       "found": "2026-12-11",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/WXS6tYvBJrY.txt"
     },
     {
@@ -132,7 +158,7 @@
       "query": "personal video essay",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/N7l8Ai2Yz6s.txt"
     },
     {
@@ -159,7 +185,7 @@
         "14:38 - lesson 3b"
       ],
       "found": "2026-12-13",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0E-5vdlgRxE.txt"
     },
     {
@@ -177,7 +203,7 @@
       "query": "I ranked every",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/v1kmGPeSN7Y.txt"
     },
     {
@@ -195,7 +221,7 @@
       "query": "things I wish I knew earlier",
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/mRDPhufpWa4.txt"
     },
     {
@@ -213,7 +239,7 @@
       "query": "things nobody tells you about",
       "chapters": [],
       "found": "2026-12-10",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/YeeTxWc-dD0.txt"
     },
     {
@@ -231,7 +257,7 @@
       "query": "trending US / People & Blogs",
       "chapters": [],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/6c435OfbKzU.txt"
     },
     {
@@ -267,7 +293,7 @@
         "21:46 Bonus: thank you for the birthday wishes"
       ],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/SeaQCHulQ3M.txt"
     },
     {
@@ -296,7 +322,7 @@
         "6:50 Accepting, and for BCA students"
       ],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/gKt-u6hhQS4.txt"
     },
     {
@@ -331,7 +357,7 @@
         "10:45 The full ranking"
       ],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/s7px-x5P5Eg.txt"
     },
     {
@@ -355,7 +381,7 @@
         "9:01 A Decision Made for the Future"
       ],
       "found": "2026-12-10",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/O1cB5rMbbPY.txt"
     },
     {
@@ -393,7 +419,7 @@
         "25:14 You Cannot Put a Price on Freedom"
       ],
       "found": "2026-12-15",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/bCtwsi9gyxk.txt"
     },
     {
@@ -426,7 +452,7 @@
         "18:33 Get Your Own Jet"
       ],
       "found": "2026-12-10",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/TQ1b4aw-HoM.txt"
     },
     {
@@ -485,7 +511,7 @@
         "18:52 39. Shops hold a grudge"
       ],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/IHM1PtC6Cm8.txt"
     },
     {
@@ -503,7 +529,7 @@
       "query": "I pretended to be",
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uo2OTB7A82Y.txt"
     },
     {
@@ -532,7 +558,7 @@
         "27:46 Find Your Tier With a Power Down Walk Through"
       ],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/m9wd6lR7mJ0.txt"
     },
     {
@@ -556,7 +582,7 @@
         "8:31 The Power of the Village"
       ],
       "found": "2026-12-14",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/tPO8_mT-JbU.txt"
     },
     {
@@ -580,7 +606,7 @@
         "6:56 Fierce, but aimed"
       ],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0oFYp77_r18.txt"
     },
     {
@@ -598,7 +624,7 @@
       "query": "I ranked every",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/VJX8jTOx16A.txt"
     },
     {
@@ -616,7 +642,7 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/lFZiGKVQAko.txt"
     },
     {
@@ -1030,6 +1056,22 @@
       "found": "2026-12-11"
     },
     {
+      "video_id": "BPqzV4MAZCw",
+      "title": "We Dressed Like a 1980s Couple for a Month",
+      "url": "https://www.youtube.com/watch?v=BPqzV4MAZCw",
+      "channel": "Buff Dudes",
+      "subscribers": 2870000,
+      "views": 1537767,
+      "channel_median_views": 214871,
+      "outlier_score": 7.2,
+      "published": "2026-12-12",
+      "duration_min": 48,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I tried living like",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "son0UOcvjZA",
       "title": "40+ *ADVANCED* SECRET MECHANICS I Wish I Knew Sooner in GTA 6",
       "url": "https://www.youtube.com/watch?v=son0UOcvjZA",
@@ -1076,6 +1118,32 @@
       "query": "short film about growing up",
       "chapters": [],
       "found": "2026-12-15"
+    },
+    {
+      "video_id": "S87Z7jbY3gE",
+      "title": "Day in the Life of a Google Senior Software Engineer",
+      "url": "https://www.youtube.com/watch?v=S87Z7jbY3gE",
+      "channel": "Bytes of Belle",
+      "subscribers": 8460,
+      "views": 193624,
+      "channel_median_views": 29159,
+      "outlier_score": 6.6,
+      "published": "2026-12-01",
+      "duration_min": 10,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "realistic day in my life computer science student",
+      "chapters": [
+        "0:00 - Intro",
+        "0:08 - Getting Ready for the Day",
+        "0:39 - Coding Tasks",
+        "2:21 - Product Design Meetings",
+        "3:53 - Lunch",
+        "4:36 - Project Brainstorming",
+        "5:49 - 1:1s and Reflections on AI",
+        "6:47 - Getting in the Holiday Spirit",
+        "8:12 - Dinner"
+      ],
+      "found": "2026-12-16"
     },
     {
       "video_id": "UIPcuxvOD-s",
@@ -1230,6 +1298,22 @@
       "query": "internet rabbit hole",
       "chapters": [],
       "found": "2026-12-12"
+    },
+    {
+      "video_id": "Q-Zxo32NETM",
+      "title": "Canadian Church Try WHOLE LECHON for the First Time!",
+      "url": "https://www.youtube.com/watch?v=Q-Zxo32NETM",
+      "channel": "FilmFlipside",
+      "subscribers": 101000,
+      "views": 326299,
+      "channel_median_views": 61900,
+      "outlier_score": 5.3,
+      "published": "2026-12-11",
+      "duration_min": 9,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I tried it for the first time",
+      "chapters": [],
+      "found": "2026-12-16"
     },
     {
       "video_id": "kah5ybEFtIE",
@@ -1858,6 +1942,22 @@
       "found": "2026-12-16"
     },
     {
+      "video_id": "3lvPgY77kz4",
+      "title": "I Copied His Story Until He Noticed..",
+      "url": "https://www.youtube.com/watch?v=3lvPgY77kz4",
+      "channel": "DJLovesEverything",
+      "subscribers": 481000,
+      "views": 261754,
+      "channel_median_views": 83056,
+      "outlier_score": 3.2,
+      "published": "2026-12-07",
+      "duration_min": 14,
+      "topic": "High-concept hook (click for one thing, get more)",
+      "query": "I copied a youtuber until he noticed me",
+      "chapters": [],
+      "found": "2026-12-16"
+    },
+    {
       "video_id": "3Fn7n39hS5c",
       "title": "SUNDAY RESET ROUTINE ❄️ winter arc edition | cleaning, daily habits, book club",
       "url": "https://www.youtube.com/watch?v=3Fn7n39hS5c",
@@ -1969,6 +2069,52 @@
       "query": "productive day in my life student",
       "chapters": [],
       "found": "2026-12-15"
+    },
+    {
+      "video_id": "_QlLLz8TbzQ",
+      "title": "How I Built It: $20K/Month Mobile App",
+      "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ",
+      "channel": "Starter Story",
+      "subscribers": 910000,
+      "views": 137960,
+      "channel_median_views": 44807,
+      "outlier_score": 3.1,
+      "published": "2026-12-06",
+      "duration_min": 24,
+      "topic": "Programming",
+      "query": "I built an app",
+      "chapters": [
+        "0:00 - a simple app",
+        "1:06 - Meet Edwin!",
+        "1:38 - What is Levla?",
+        "3:25 - Founder background",
+        "5:09 - More simple app ideas",
+        "6:02 - Finding the idea for Levla",
+        "7:33 - Building the app & tech stack",
+        "9:58 - the \"wow\" factor",
+        "14:05 - Build the best possible product",
+        "14:39 - Zero to $20K/month",
+        "19:38 - App demo",
+        "20:51 - Final advice",
+        "22:47 - Reflections & takeaways"
+      ],
+      "found": "2026-12-16"
+    },
+    {
+      "video_id": "4QaqwooMX2A",
+      "title": "5 Things I Wish I Had Known Before Jumping Into Season 16 (Diablo 4)",
+      "url": "https://www.youtube.com/watch?v=4QaqwooMX2A",
+      "channel": "OwnMode",
+      "subscribers": 13500,
+      "views": 69926,
+      "channel_median_views": 22451,
+      "outlier_score": 3.1,
+      "published": "2026-12-02",
+      "duration_min": 9,
+      "topic": "Lists and rankings",
+      "query": "things I wish I knew earlier",
+      "chapters": [],
+      "found": "2026-12-16"
     },
     {
       "video_id": "SkTiGX4StOg",
@@ -2126,7 +2272,7 @@
       "duration_min": 34,
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "RequestBlocked",
+      "transcript_error": "IpBlocked",
       "transcript": "transcripts/5jvZpZYOS8Q.txt"
     },
     {
@@ -2144,7 +2290,7 @@
       "duration_min": 17,
       "chapters": [],
       "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/dsd2vOAxrgw.txt"
     },
     {
@@ -2162,8 +2308,44 @@
       "duration_min": 20,
       "chapters": [],
       "found": "2026-12-13",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/MXM6l0cr3YY.txt"
+    },
+    {
+      "video_id": "Le1auvkspTU",
+      "title": "Fortnite Doubled Down On AI…",
+      "url": "https://www.youtube.com/watch?v=Le1auvkspTU",
+      "channel": "kat 'n chat",
+      "creator": "katnchat",
+      "core_vibe": false,
+      "subscribers": 395000,
+      "views": 98408,
+      "channel_median_views": 58540,
+      "outlier_score": 1.7,
+      "published": "2026-12-13",
+      "duration_min": 25,
+      "chapters": [],
+      "found": "2026-12-16",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/Le1auvkspTU.txt"
+    },
+    {
+      "video_id": "D2luGhB7iDM",
+      "title": "Someone keeps cloning Adobe apps (they're scary good)",
+      "url": "https://www.youtube.com/watch?v=D2luGhB7iDM",
+      "channel": "Bog",
+      "creator": "Bog",
+      "core_vibe": true,
+      "subscribers": 661000,
+      "views": 355500,
+      "channel_median_views": 207225,
+      "outlier_score": 1.7,
+      "published": "2026-12-08",
+      "duration_min": 13,
+      "chapters": [],
+      "found": "2026-12-16",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/D2luGhB7iDM.txt"
     },
     {
       "video_id": "RIEH2L1I2a8",
@@ -2180,7 +2362,7 @@
       "duration_min": 20,
       "chapters": [],
       "found": "2026-12-11",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/RIEH2L1I2a8.txt"
     },
     {
@@ -2212,9 +2394,9 @@
         "10:16 Wool Jacket"
       ],
       "found": "2026-12-15",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0ItC6tMHRAM.txt"
     }
   ],
-  "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)"
+  "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)"
 }
