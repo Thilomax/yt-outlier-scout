@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "pool_days": 7,
   "new_today": 11,
-  "count": 100,
+  "count": 97,
   "outliers": [
     {
       "video_id": "1DowPvJ3yH4",
@@ -27,7 +27,7 @@
         "8:26 Part Five: The Crack of Light"
       ],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/1DowPvJ3yH4.txt"
     },
     {
@@ -45,7 +45,7 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-13",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/4g0JCADkCQk.txt"
     },
     {
@@ -86,26 +86,8 @@
         "14:35 The final haul"
       ],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/mnhlj3AT1Fc.txt"
-    },
-    {
-      "video_id": "iA0HyNT-QAQ",
-      "title": "This Is What University Is Actually Like",
-      "url": "https://www.youtube.com/watch?v=iA0HyNT-QAQ",
-      "channel": "Reodan Nathan ",
-      "subscribers": 8550,
-      "views": 120386,
-      "channel_median_views": 1157,
-      "outlier_score": 104.1,
-      "published": "2026-12-05",
-      "duration_min": 7,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "what it's actually like to",
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/iA0HyNT-QAQ.txt"
     },
     {
       "video_id": "N7l8Ai2Yz6s",
@@ -122,7 +104,7 @@
       "query": "personal video essay",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/N7l8Ai2Yz6s.txt"
     },
     {
@@ -149,7 +131,7 @@
         "14:38 - lesson 3b"
       ],
       "found": "2026-12-13",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0E-5vdlgRxE.txt"
     },
     {
@@ -167,7 +149,7 @@
       "query": "I ranked every",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/v1kmGPeSN7Y.txt"
     },
     {
@@ -226,7 +208,7 @@
         "18:12 39. Split the heat mid-robbery"
       ],
       "found": "2026-12-17",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/253rxbRN3yo.txt"
     },
     {
@@ -251,7 +233,7 @@
         "13:39 Allow Yourself to Grow From Mistakes"
       ],
       "found": "2026-12-18",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Rogj_KhUqpM.txt"
     },
     {
@@ -269,8 +251,44 @@
       "query": "advice for people in their 20s",
       "chapters": [],
       "found": "2026-12-18",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/us9o7Gp74uM.txt"
+    },
+    {
+      "video_id": "V5XvjxY5yWI",
+      "title": "Princess Luna's Secret 🌙 The Truth About Her Nightmares | My Little Pony: Friendship is Magic",
+      "url": "https://www.youtube.com/watch?v=V5XvjxY5yWI",
+      "channel": "My Little Pony - Official Channel",
+      "subscribers": 6590000,
+      "views": 76877,
+      "channel_median_views": 1259,
+      "outlier_score": 61.1,
+      "published": "2026-12-12",
+      "duration_min": 19,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "the truth about my",
+      "chapters": [],
+      "found": "2026-12-19",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/V5XvjxY5yWI.txt"
+    },
+    {
+      "video_id": "aSoExnrVALw",
+      "title": "reading NCERT is an art, learn how to master it (before it’s too late)⌛️",
+      "url": "https://www.youtube.com/watch?v=aSoExnrVALw",
+      "channel": "madhav tripathi",
+      "subscribers": 21400,
+      "views": 196147,
+      "channel_median_views": 3221,
+      "outlier_score": 60.9,
+      "published": "2026-11-16",
+      "duration_min": 7,
+      "topic": "Studying",
+      "query": "how I study effectively",
+      "chapters": [],
+      "found": "2026-12-19",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/aSoExnrVALw.txt"
     },
     {
       "video_id": "mRDPhufpWa4",
@@ -287,91 +305,8 @@
       "query": "things I wish I knew earlier",
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/mRDPhufpWa4.txt"
-    },
-    {
-      "video_id": "6c435OfbKzU",
-      "title": "Sellers Are FURIOUS With Etsy and Leaving the Platform Over This",
-      "url": "https://www.youtube.com/watch?v=6c435OfbKzU",
-      "channel": "Memory Box Candle Co",
-      "subscribers": 169000,
-      "views": 205507,
-      "channel_median_views": 4000,
-      "outlier_score": 51.4,
-      "published": "2026-12-08",
-      "duration_min": 21,
-      "topic": "Trending: People & Blogs",
-      "query": "trending US / People & Blogs",
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/6c435OfbKzU.txt"
-    },
-    {
-      "video_id": "SeaQCHulQ3M",
-      "title": "A Japanese Nurse After Work 🇯🇵 Sleeping Alone in a Tiny Capsule Hotel | $40 with Breakfast",
-      "url": "https://www.youtube.com/watch?v=SeaQCHulQ3M",
-      "channel": "A Nurse living in JAPAN🇯🇵",
-      "subscribers": 11400,
-      "views": 592571,
-      "channel_median_views": 13814,
-      "outlier_score": 42.9,
-      "published": "2026-12-03",
-      "duration_min": 23,
-      "topic": "Trending: People & Blogs",
-      "query": "trending US / People & Blogs",
-      "chapters": [
-        "0:00 After work: I'm not going home tonight",
-        "1:03 Dinner at Sukiya: beef sukiyaki hot pot (950 yen)",
-        "5:50 Subway to the hotel",
-        "7:10 FIRST CABIN: check-in",
-        "8:04 Walking to my capsule",
-        "8:31 My capsule: first look",
-        "10:10 How small is it? Size and price",
-        "11:14 1:46 AM: I fell asleep...",
-        "13:21 2:44 AM: after the bath",
-        "14:08 Cola in the lounge at 3 AM",
-        "15:35 3:10 AM: going to bed",
-        "16:39 The next morning: how did I sleep?",
-        "17:31 Breakfast at the hotel's cafe",
-        "18:18 My honest review: good parts and hard parts",
-        "19:52 A little tour of my room",
-        "21:19 Check-out",
-        "21:46 Bonus: thank you for the birthday wishes"
-      ],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/SeaQCHulQ3M.txt"
-    },
-    {
-      "video_id": "gKt-u6hhQS4",
-      "title": "BCA to 16 LPA AI Engineer at Cognizant: The Exact Path I Followed",
-      "url": "https://www.youtube.com/watch?v=gKt-u6hhQS4",
-      "channel": "Bhargav Simplifies",
-      "subscribers": 3730,
-      "views": 402596,
-      "channel_median_views": 9985,
-      "outlier_score": 40.3,
-      "published": "2026-11-30",
-      "duration_min": 8,
-      "topic": "Day in the life (best performer, double down)",
-      "query": "day in my life software engineering student",
-      "chapters": [
-        "0:00 BCA, one failed subject, 16 LPA",
-        "0:24 My college days",
-        "0:52 Final semester, zero placement drives",
-        "1:17 What an AI engineer actually needs",
-        "2:34 300+ applications, zero replies",
-        "3:11 My weak points",
-        "4:07 Building real AI projects",
-        "5:14 Resume rewrite, 30+ interviews",
-        "6:02 Cognizant rounds and the offer",
-        "6:50 Accepting, and for BCA students"
-      ],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/gKt-u6hhQS4.txt"
     },
     {
       "video_id": "hcSW0-Lgb00",
@@ -388,7 +323,7 @@
       "query": "the truth about my",
       "chapters": [],
       "found": "2026-12-17",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/hcSW0-Lgb00.txt"
     },
     {
@@ -423,7 +358,7 @@
         "10:45 The full ranking"
       ],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/s7px-x5P5Eg.txt"
     },
     {
@@ -461,7 +396,7 @@
         "25:14 You Cannot Put a Price on Freedom"
       ],
       "found": "2026-12-15",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/bCtwsi9gyxk.txt"
     },
     {
@@ -486,7 +421,7 @@
         "29:38 level 5"
       ],
       "found": "2026-12-17",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/S0OvIf4lZqI.txt"
     },
     {
@@ -504,67 +439,37 @@
       "query": "what it's actually like to",
       "chapters": [],
       "found": "2026-12-17",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/mDBcbKkz1vE.txt"
     },
     {
-      "video_id": "IHM1PtC6Cm8",
-      "title": "GTA 6: +60 Insane Things You'll WISH You Knew SOONER",
-      "url": "https://www.youtube.com/watch?v=IHM1PtC6Cm8",
-      "channel": "GigaFiga",
-      "subscribers": 1300,
-      "views": 66952,
-      "channel_median_views": 2971,
-      "outlier_score": 22.5,
-      "published": "2026-12-08",
-      "duration_min": 31,
-      "topic": "Lists and rankings",
-      "query": "things I wish I knew earlier",
+      "video_id": "MBkTIxfihEM",
+      "title": "Every Man MUST Study John Wick",
+      "url": "https://www.youtube.com/watch?v=MBkTIxfihEM",
+      "channel": "Md Sojib",
+      "subscribers": 1070,
+      "views": 50481,
+      "channel_median_views": 2169,
+      "outlier_score": 23.3,
+      "published": "2026-12-12",
+      "duration_min": 17,
+      "topic": "Short film / cinematic",
+      "query": "personal video essay",
       "chapters": [
-        "0:00 Intro",
-        "0:36 1. Steal the Coil Raiden and it drives you to the cops",
-        "1:03 2. Open the Dawson Dam floodgates",
-        "1:30 3. The exploding beached whale",
-        "1:59 4. A bunker with your own body",
-        "2:26 5. Rita the psychic: \"lots of twins\"",
-        "2:54 6. Red Hulk Kyle",
-        "3:23 7. Your car can get haunted",
-        "3:51 8. Bulletproof cars",
-        "4:19 9. The cops' armored van in Hamlet",
-        "4:48 10. Steal an airliner (and the fighter jets)",
-        "5:14 11. The army opens the gate for you",
-        "5:40 12. Free the polar bear",
-        "6:08 13. The storage unit drink",
-        "6:35 14. The sniper triangle",
-        "7:06 15. Film the cops to stop an arrest",
-        "7:33 16. The Sands of Time sunbather",
-        "8:02 17. Dogs mourn their owners",
-        "8:31 18. The floating van",
-        "9:03 19. The Capri police cages",
-        "9:30 20. Steal an orca",
-        "9:58 21. The fish bomb salesman",
-        "10:30 22. The thief dog of Vice Beach",
-        "11:00 23. The Strength stat lies about crashes",
-        "11:33 24. The tip line is run by the killer",
-        "12:02 25. Rob the robbers",
-        "12:30 26. The VR guy from the trailer",
-        "12:59 27. \"Can I hold your gun?\"",
-        "13:27 28. The tiger in the stuck van",
-        "13:56 29. A tiger clears a gang hideout",
-        "14:25 30. The giant snake and the influencer's last video",
-        "14:55 31. The python in the trunk",
-        "15:21 32. The owner's cat attacks you",
-        "15:47 33. Raul quotes Big Smoke",
-        "16:16 34. The HOA serial killer",
-        "16:47 35. The pentagram warehouse",
-        "17:18 36. The sunken band jet",
-        "17:48 37. Steroid Lucia",
-        "18:18 38. Partner warp (and the tracker trick)",
-        "18:52 39. Shops hold a grudge"
+        "00:00 - Intro",
+        "01:27 - Lesson 1: Focus. Commitment. Will.",
+        "03:20 - Lesson 2: Master the Basics",
+        "05:08 - Lesson 3: Your Word Is Your Bond",
+        "06:50 - Lesson 4: It Was Never About the Dog",
+        "08:36 - Lesson 5: Respect the Rules",
+        "10:29 - Lesson 6: Say Less",
+        "12:18 - Lesson 7: Earn Your Allies",
+        "13:56 - The Warning: What Wick Gets Wrong",
+        "15:28 - The Real Lesson"
       ],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/IHM1PtC6Cm8.txt"
+      "found": "2026-12-19",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/MBkTIxfihEM.txt"
     },
     {
       "video_id": "uo2OTB7A82Y",
@@ -581,7 +486,7 @@
       "query": "I pretended to be",
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/uo2OTB7A82Y.txt"
     },
     {
@@ -610,7 +515,7 @@
         "27:46 Find Your Tier With a Power Down Walk Through"
       ],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/m9wd6lR7mJ0.txt"
     },
     {
@@ -634,7 +539,7 @@
         "8:31 The Power of the Village"
       ],
       "found": "2026-12-14",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/tPO8_mT-JbU.txt"
     },
     {
@@ -658,7 +563,7 @@
         "6:56 Fierce, but aimed"
       ],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0oFYp77_r18.txt"
     },
     {
@@ -676,26 +581,8 @@
       "query": "I ranked every",
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/VJX8jTOx16A.txt"
-    },
-    {
-      "video_id": "lFZiGKVQAko",
-      "title": "ONE SLAP CHANGED EVERYTHING — The Truth Finally Comes Out! 😱 | PART 3 | Nollywood Movie",
-      "url": "https://www.youtube.com/watch?v=lFZiGKVQAko",
-      "channel": "Bound by Betrayal",
-      "subscribers": 8980,
-      "views": 238018,
-      "channel_median_views": 13078,
-      "outlier_score": 18.2,
-      "published": "2026-11-21",
-      "duration_min": 59,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "the truth about my",
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/lFZiGKVQAko.txt"
     },
     {
       "video_id": "FuU0ub7V3yg",
@@ -729,7 +616,9 @@
       "topic": "Broad (any topic strangers click on)",
       "query": "the truth about my",
       "chapters": [],
-      "found": "2026-12-18"
+      "found": "2026-12-18",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
+      "transcript": "transcripts/ziR8K-_ZP0A.txt"
     },
     {
       "video_id": "wWy7A7md9-g",
@@ -952,24 +841,6 @@
       "transcript": "transcripts/Fmq52WoW6xQ.txt"
     },
     {
-      "video_id": "iGpl8L3XIF8",
-      "title": "TheBurntPeanut FIRST TIME ON GTA 6 (TRY NOT TO LAUGH) FUNNY MOMENTS ON GTA VI!",
-      "url": "https://www.youtube.com/watch?v=iGpl8L3XIF8",
-      "channel": "BurntPeanut Plus",
-      "subscribers": 30400,
-      "views": 311965,
-      "channel_median_views": 27625,
-      "outlier_score": 11.3,
-      "published": "2026-11-18",
-      "duration_min": 32,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I tried it for the first time",
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/iGpl8L3XIF8.txt"
-    },
-    {
       "video_id": "zgDG-6siC9o",
       "title": "Your First Highway Ride: What Nobody Tells You",
       "url": "https://www.youtube.com/watch?v=zgDG-6siC9o",
@@ -1036,24 +907,6 @@
       "found": "2026-12-17"
     },
     {
-      "video_id": "s1vpYv76Dvk",
-      "title": "I Lived With The Tribe That BREATHES Underwater!",
-      "url": "https://www.youtube.com/watch?v=s1vpYv76Dvk",
-      "channel": "Nick Kratka",
-      "subscribers": 7030000,
-      "views": 28061860,
-      "channel_median_views": 2610686,
-      "outlier_score": 10.7,
-      "published": "2026-11-01",
-      "duration_min": 28,
-      "topic": "High-concept hook (click for one thing, get more)",
-      "query": "I tried living like",
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/s1vpYv76Dvk.txt"
-    },
-    {
       "video_id": "9XQnLhN_Em0",
       "title": "Recovery Methods Tier List (for building muscle)",
       "url": "https://www.youtube.com/watch?v=9XQnLhN_Em0",
@@ -1118,32 +971,6 @@
       "found": "2026-12-18"
     },
     {
-      "video_id": "Nrv88V8p9XQ",
-      "title": "Jon Stewart on Jensen Huang's Evasive Testimony & Chuck Schumer’s Teary Farewell | The Daily Show",
-      "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
-      "channel": "The Daily Show",
-      "subscribers": 14200000,
-      "views": 6929362,
-      "channel_median_views": 796176,
-      "outlier_score": 8.7,
-      "published": "2026-12-08",
-      "duration_min": 27,
-      "topic": "Trending: Comedy",
-      "query": "trending US / Comedy",
-      "chapters": [
-        "0:00 - Jon Stewart's TDS Welcome",
-        "0:32 - Senator Schumer Announces Retirement (in 2028)",
-        "4:45 - Schumer Plans to Spend the Next Two Years \"Pushing MAGA Out\"",
-        "7:37 - Jensen Huang & the Nvidia Scandal Continues",
-        "10:37 - Trump Feels Huang Has Been Exonerated from all Wrongdoing",
-        "11:10 - Todd Blanche Chimes in on the Jensen Huang Case",
-        "15:00 - Jensen Huang Dodges Questions on Capitol Hill",
-        "18:43 - Jensen Huang Displays New AI Computer",
-        "21:58 - Jon Stewart Questions the Importance of the AI Race"
-      ],
-      "found": "2026-12-12"
-    },
-    {
       "video_id": "8zdKQM1w39I",
       "title": "10 Most Dangerous Places in KwaZulu-Natal Nobody Tells You About",
       "url": "https://www.youtube.com/watch?v=8zdKQM1w39I",
@@ -1186,6 +1013,22 @@
       "found": "2026-12-13"
     },
     {
+      "video_id": "Oejg9qZ53w4",
+      "title": "My Wife Went to the Hospital",
+      "url": "https://www.youtube.com/watch?v=Oejg9qZ53w4",
+      "channel": "Zach and Michelle",
+      "subscribers": 3700000,
+      "views": 6305723,
+      "channel_median_views": 805240,
+      "outlier_score": 7.8,
+      "published": "2026-12-06",
+      "duration_min": 15,
+      "topic": "Trending: People & Blogs",
+      "query": "trending US / People & Blogs",
+      "chapters": [],
+      "found": "2026-12-19"
+    },
+    {
       "video_id": "u5eav7xaE60",
       "title": "I Tried Gilla VR (my first ever VR game!!!)",
       "url": "https://www.youtube.com/watch?v=u5eav7xaE60",
@@ -1200,6 +1043,22 @@
       "query": "I tried it for the first time",
       "chapters": [],
       "found": "2026-12-15"
+    },
+    {
+      "video_id": "a7_G1l0jKDg",
+      "title": "A Day in My Life as a 2nd Year MBBS Student 🩺 | GMC Baramulla | Medicine Posting Vlog #mbbs#medicos",
+      "url": "https://www.youtube.com/watch?v=a7_G1l0jKDg",
+      "channel": "    Medscape with Fazil",
+      "subscribers": 1010,
+      "views": 10244,
+      "channel_median_views": 1358,
+      "outlier_score": 7.5,
+      "published": "2026-12-10",
+      "duration_min": 7,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "a normal day in my life college student",
+      "chapters": [],
+      "found": "2026-12-19"
     },
     {
       "video_id": "BPqzV4MAZCw",
@@ -1350,6 +1209,22 @@
       "found": "2026-12-13"
     },
     {
+      "video_id": "9SeFa1a-49M",
+      "title": "spending a day in nyc like anthony bourdain would | living curiously",
+      "url": "https://www.youtube.com/watch?v=9SeFa1a-49M",
+      "channel": "Samuel Einbaum",
+      "subscribers": 31000,
+      "views": 305379,
+      "channel_median_views": 52862,
+      "outlier_score": 5.8,
+      "published": "2026-12-08",
+      "duration_min": 14,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "I spent a day as",
+      "chapters": [],
+      "found": "2026-12-19"
+    },
+    {
       "video_id": "KicrQiIOp08",
       "title": "“I LEARNED THE HARD WAY!” Canelo Alvarez Talks About Money, Financial Mistakes & Floyd Mayweather!",
       "url": "https://www.youtube.com/watch?v=KicrQiIOp08",
@@ -1364,22 +1239,6 @@
       "query": "lessons I learned the hard way",
       "chapters": [],
       "found": "2026-12-18"
-    },
-    {
-      "video_id": "VS2A9SR6cZ8",
-      "title": "Morgellons: The Internet's Most Disturbing Medical Rabbit Hole",
-      "url": "https://www.youtube.com/watch?v=VS2A9SR6cZ8",
-      "channel": "Highwayman",
-      "subscribers": 6120,
-      "views": 52048,
-      "channel_median_views": 9653,
-      "outlier_score": 5.4,
-      "published": "2026-12-08",
-      "duration_min": 12,
-      "topic": "PC-only (facecam + screen, under 2h to record)",
-      "query": "internet rabbit hole",
-      "chapters": [],
-      "found": "2026-12-12"
     },
     {
       "video_id": "GjfzCt25D-Y",
@@ -1480,6 +1339,22 @@
       "found": "2026-12-16"
     },
     {
+      "video_id": "3ADHI-LPZcQ",
+      "title": "I Ranked Every GTA 6 Ending From Best to Worst",
+      "url": "https://www.youtube.com/watch?v=3ADHI-LPZcQ",
+      "channel": "DarkViperAU",
+      "subscribers": 2410000,
+      "views": 431572,
+      "channel_median_views": 93311,
+      "outlier_score": 4.6,
+      "published": "2026-12-06",
+      "duration_min": 46,
+      "topic": "Lists and rankings",
+      "query": "I ranked every",
+      "chapters": [],
+      "found": "2026-12-19"
+    },
+    {
       "video_id": "K92rFCjzSVk",
       "title": "I Learned This The Hard Way: Keep These 6 Things Private",
       "url": "https://www.youtube.com/watch?v=K92rFCjzSVk",
@@ -1504,45 +1379,6 @@
         "12:02 Bloopers"
       ],
       "found": "2026-12-14"
-    },
-    {
-      "video_id": "5BFmt2pPIJ4",
-      "title": "Things Nobody Tells You Before Your First Job | The Hop Pod Ep 169",
-      "url": "https://www.youtube.com/watch?v=5BFmt2pPIJ4",
-      "channel": "You Got Watch | YGW ",
-      "subscribers": 80200,
-      "views": 98959,
-      "channel_median_views": 22703,
-      "outlier_score": 4.4,
-      "published": "2026-12-02",
-      "duration_min": 35,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "things nobody tells you about",
-      "chapters": [
-        "00:00 Teaser",
-        "01:07 Topic Of The Day",
-        "01:22 Guest Introductions",
-        "02:51 What was everyone’s first working experience like?",
-        "06:68 What should youths look out for in their first job?",
-        "08:20 Pearlyn and Daryl’s post-graduation career aspirations",
-        "09:10 How does the Progressive Wage Model work in the retail sector?",
-        "09:34 Edwin’s thoughts on youths becoming livestreamers or influencers",
-        "10:16 How are workplace issues and legal challenges changing across generations?",
-        "13:21 Daryl’s working experience",
-        "15:16 Edwin’s advice to Daryl",
-        "17:41 The Question Pod",
-        "20:58 Pearlyn’s working experience",
-        "25:48 Edwin’s advice to Pearlyn",
-        "27:42 What are some workplace red flags young workers shouldn’t ignore?",
-        "28:57 Are good colleagues enough to make you stay in a job you dislike?",
-        "30:37 Joie’s advice to Daryl and Pearlyn",
-        "31:28 Q’s advice to Daryl and Pearlyn",
-        "32:51 How can employees seek help?",
-        "33:40 Reflections",
-        "34:16 Outro",
-        "34:32 Bloopers"
-      ],
-      "found": "2026-12-12"
     },
     {
       "video_id": "KBjOPmhx-28",
@@ -1597,22 +1433,6 @@
       "query": "I let my viewers decide",
       "chapters": [],
       "found": "2026-12-14"
-    },
-    {
-      "video_id": "GJK-iy4jPVA",
-      "title": "Millionaire Offered a Stranger Cash to Come to His Family's Party—But He Was Keeping a Secret",
-      "url": "https://www.youtube.com/watch?v=GJK-iy4jPVA",
-      "channel": "Nightfall Drama",
-      "subscribers": 175000,
-      "views": 8551247,
-      "channel_median_views": 2256088,
-      "outlier_score": 3.8,
-      "published": "2026-11-26",
-      "duration_min": 52,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I asked strangers",
-      "chapters": [],
-      "found": "2026-12-12"
     },
     {
       "video_id": "9CgNmOv5lV4",
@@ -1694,6 +1514,22 @@
       "found": "2026-12-17"
     },
     {
+      "video_id": "mZR1kQealmU",
+      "title": "VLOG | These are not the 20s I was promised 🙂‍↕️💕 | Kenyan YouTuber ",
+      "url": "https://www.youtube.com/watch?v=mZR1kQealmU",
+      "channel": "zarilyn zonroe",
+      "subscribers": 36300,
+      "views": 94747,
+      "channel_median_views": 25048,
+      "outlier_score": 3.8,
+      "published": "2026-11-23",
+      "duration_min": 40,
+      "topic": "Day in the life (best performer, double down)",
+      "query": "day in my life vlog 20s",
+      "chapters": [],
+      "found": "2026-12-19"
+    },
+    {
       "video_id": "1v5RtGniktI",
       "title": "If You Want to Study Less and Score Higher, Watch This Video",
       "url": "https://www.youtube.com/watch?v=1v5RtGniktI",
@@ -1764,26 +1600,6 @@
       "found": "2026-12-16"
     },
     {
-      "video_id": "vdUY6rEZ7QQ",
-      "title": "The “Anti-Woke” Outrage Is Ruining Video Game Discourse",
-      "url": "https://www.youtube.com/watch?v=vdUY6rEZ7QQ",
-      "channel": "Matto On Games",
-      "subscribers": 1510,
-      "views": 10088,
-      "channel_median_views": 2818,
-      "outlier_score": 3.6,
-      "published": "2026-12-05",
-      "duration_min": 8,
-      "topic": "Short film / cinematic",
-      "query": "personal video essay",
-      "chapters": [
-        "00:00 Intro",
-        "00:35 Video Essay",
-        "06:18 Unscripted Personal Outro"
-      ],
-      "found": "2026-12-12"
-    },
-    {
       "video_id": "nLRUeMbbEMY",
       "title": "What It's ACTUALLY Like to Live in Saint Denis...",
       "url": "https://www.youtube.com/watch?v=nLRUeMbbEMY",
@@ -1848,6 +1664,47 @@
       "found": "2026-12-17"
     },
     {
+      "video_id": "8ajGytaR5GY",
+      "title": "GTA 6 is actually 5 separate games",
+      "url": "https://www.youtube.com/watch?v=8ajGytaR5GY",
+      "channel": "habie147",
+      "subscribers": 913000,
+      "views": 926664,
+      "channel_median_views": 266910,
+      "outlier_score": 3.5,
+      "published": "2026-12-12",
+      "duration_min": 8,
+      "topic": "Broad (any topic strangers click on)",
+      "query": "what it's actually like to",
+      "chapters": [],
+      "found": "2026-12-19"
+    },
+    {
+      "video_id": "MMeIwQk2p3A",
+      "title": "80% OFF Energy Bills With NO Solar? Anker SOLIX XE",
+      "url": "https://www.youtube.com/watch?v=MMeIwQk2p3A",
+      "channel": "Artisan Electrics",
+      "subscribers": 400000,
+      "views": 402574,
+      "channel_median_views": 118401,
+      "outlier_score": 3.4,
+      "published": "2026-12-15",
+      "duration_min": 21,
+      "topic": "Trending: Science & Tech",
+      "query": "trending GB / Science & Tech",
+      "chapters": [
+        "0:00 Can a Battery Without Solar Cut Your Bills?",
+        "2:01 Installing the Anker SOLIX XE",
+        "3:15 Tom's Bills and the Battery Plan",
+        "7:55 The Tiny Backup Switch",
+        "10:01 Sizing a Battery for a Heat Pump",
+        "12:19 Switching On and Commissioning",
+        "15:21 Anker SOLIX XE Specs",
+        "18:12 The Power Cut Test"
+      ],
+      "found": "2026-12-19"
+    },
+    {
       "video_id": "niZY_dUq3tg",
       "title": "12 Things I Wish I Knew Before Playing Path of Exile 2",
       "url": "https://www.youtube.com/watch?v=niZY_dUq3tg",
@@ -1895,6 +1752,38 @@
       "query": "I tested every",
       "chapters": [],
       "found": "2026-12-16"
+    },
+    {
+      "video_id": "onbYyGSN0u4",
+      "title": "SharePoint HTML Views: I Built an App Inside a Document Library (No Code)",
+      "url": "https://www.youtube.com/watch?v=onbYyGSN0u4",
+      "channel": "Daniel Anderson",
+      "subscribers": 21700,
+      "views": 13820,
+      "channel_median_views": 4130,
+      "outlier_score": 3.3,
+      "published": "2026-11-10",
+      "duration_min": 30,
+      "topic": "Programming",
+      "query": "I built an app",
+      "chapters": [
+        "00:00 What we're building",
+        "00:45 The scenario: 120 documents, 10 days",
+        "03:55 Build the library from a Markdown schema",
+        "07:10 Upload the data room",
+        "08:15 Run autofill on files inside folders",
+        "09:50 Spot-check the autofill results",
+        "11:15 View 1: Deal summary",
+        "14:20 View 2: Change of control",
+        "16:20 View 3: Expiry cliff",
+        "18:45 Fill the Section column with Copilot",
+        "21:20 View 4: Red flags heat map",
+        "23:00 View 5: Questions for the seller",
+        "24:50 Late documents: the numbers move",
+        "26:10 View 6: Everything in one tabbed view",
+        "28:50 Wrap-up"
+      ],
+      "found": "2026-12-19"
     },
     {
       "video_id": "2bvCmAVWHwE",
@@ -2102,22 +1991,6 @@
       "found": "2026-12-17"
     },
     {
-      "video_id": "i7rN_2Om8sY",
-      "title": "I Spent A Day With A Psychotic Homeless Man..",
-      "url": "https://www.youtube.com/watch?v=i7rN_2Om8sY",
-      "channel": "Chadwick",
-      "subscribers": 7590,
-      "views": 78686,
-      "channel_median_views": 26169,
-      "outlier_score": 3.0,
-      "published": "2026-11-11",
-      "duration_min": 15,
-      "topic": "Broad (any topic strangers click on)",
-      "query": "I spent a day as",
-      "chapters": [],
-      "found": "2026-12-12"
-    },
-    {
       "video_id": "7ei5etpjGQM",
       "title": "James May plays GTA VI for the first time",
       "url": "https://www.youtube.com/watch?v=7ei5etpjGQM",
@@ -2268,26 +2141,8 @@
       "duration_min": 34,
       "chapters": [],
       "found": "2026-12-15",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "transcript": "transcripts/5jvZpZYOS8Q.txt"
-    },
-    {
-      "video_id": "dsd2vOAxrgw",
-      "title": "Swoozie Just Doubled Down on AI...Again",
-      "url": "https://www.youtube.com/watch?v=dsd2vOAxrgw",
-      "channel": "kat 'n chat",
-      "creator": "katnchat",
-      "core_vibe": false,
-      "subscribers": 392000,
-      "views": 195308,
-      "channel_median_views": 65773,
-      "outlier_score": 3.0,
-      "published": "2026-12-08",
-      "duration_min": 17,
-      "chapters": [],
-      "found": "2026-12-12",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
-      "transcript": "transcripts/dsd2vOAxrgw.txt"
     },
     {
       "video_id": "MXM6l0cr3YY",
@@ -2304,7 +2159,7 @@
       "duration_min": 20,
       "chapters": [],
       "found": "2026-12-13",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/MXM6l0cr3YY.txt"
     },
     {
@@ -2322,7 +2177,7 @@
       "duration_min": 25,
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/Le1auvkspTU.txt"
     },
     {
@@ -2340,7 +2195,7 @@
       "duration_min": 13,
       "chapters": [],
       "found": "2026-12-16",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/D2luGhB7iDM.txt"
     },
     {
@@ -2372,9 +2227,9 @@
         "10:16 Wool Jacket"
       ],
       "found": "2026-12-15",
-      "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)",
+      "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)",
       "transcript": "transcripts/0ItC6tMHRAM.txt"
     }
   ],
-  "transcript_error": "IpBlocked (YouTube blocked transcript requests from this server)"
+  "transcript_error": "RequestBlocked (YouTube blocked transcript requests from this server)"
 }
