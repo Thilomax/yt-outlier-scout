@@ -1,0 +1,37 @@
+# I Tested the Viral GitHub Repo That Recreated ChatGPT Skydive
+Corey McClain | 84,414 views vs usual 998 (84.6x) | 10 min | https://www.youtube.com/watch?v=TrBIOW6Ue7E
+
+## Transcript
+(unavailable: watch the video itself)
+
+## Chapters (from the description)
+00:00 Did Skydive help build its own clone?
+00:21 Freefall on GitHub and why model choice matters
+01:08 What I changed to get voice replies working
+01:29 Turning on Live mode
+02:08 Why Freefall kept interrupting itself
+02:38 Freefall tries to start a Canva thumbnail
+03:27 Skydive gets the same Canva request
+04:01 Can Freefall research my YouTube titles?
+05:12 Skydive takes on YouTube Studio
+06:34 Trying to quit Freefall
+07:04 Why Skydive paused at 50%
+07:34 Asking Skydive to uninstall Freefall
+08:41 Would I switch?
+
+## Top comments (by relevance)
+(55 likes) Thanks for exposing unreviewed AI SLOP
+(59 likes) I’ve been testing it out. It honestly needs lots of improvement.
+(23 likes) 6:35 Thats a red flag. I wouldn't use anything that hides it self. Who knows what this thing is doing in the background
+(15 likes) Great video. I think it's a rushed attempt to be the first rather than good. However, anything started is better than nothing. I'm definitely not in the camp of those who have never released anything, yet critique everything. It's a good first start that you have correctly identified the issues. It's also the difference of a one man team vs hundreds or more on a project with unlimited budget.
+(5 likes) It's good that you highlighted the rather critical audio issue of it listening to itself, but after identifying that you should have gone to headphones to isolate it's audio from itself so that you could just get through the various commands more easily to show where it worked well vs. didn't. All in all though, great work. Kind of reminds me of the "oh look they cloned everything from Adobe!" and
+(1 likes) For being made in 30 minutes, it's impressive.
+(3 likes) The reason OpenAI did not ship the voice-over feature is not because it hears itself talk, because OpenAI has the live mode, which is basically the same thing, but because there is echo cancellation, it does not hear itself talk. This developer should have enabled echo cancellation or should have provided a setting where you could disable the voice feature, right? But that is not the reason why Op
+(7 likes) I don’t think it’s meant to try and make you choose it over skydive It’s meant for people that are not on the hundred dollar plan and won’t have access to skydive So keep that in mind in your comparison, not everyone’s paying 100 a month
+(6 likes) thanks for the video, I made my own app, passed all your tests, I integrated Hex Ai (Extremely Accurate) voice to text to communicate to codex (Engine). Mine doesn't have a voice yet though....not sure i'm gonna add it.
+(0 likes) It is not ready period. Thankx for the info Corey. Already subscribe your channel, Regards!
+(4 likes) I’m not sure how you can say free fall is a great piece of software because as you showed it’s literally unusable? Great idea? For sure but let’s just be honest. Horrible gtm version not there yet. But I do appreciate you making this video and your approaches to test equally. Well done!
+(1 likes) finally an honest review. models need to improve for freefall to start working.
+(0 likes) you should have used a voice separator co-app to get it to distinguish between its own voice and your or any other voices. tested it with my app that works well.
+(0 likes) Can you tell us how you added voice?
+(0 likes) Nothing will be as quick as first party. OpenAI is using its full 1st party stack and compute. And core of its speed comes from the decisions api.
