@@ -1,0 +1,22 @@
+# I Tested The Viral FREE And UNLIMITED OpenAI Skydive Repo
+Taha El Harti | Making AI Useful | 52,596 views vs usual 1,934 (27.2x) | 6 min | https://www.youtube.com/watch?v=3I3YAlca58o
+
+## Transcript
+(unavailable: watch the video itself)
+
+## Top comments (by relevance)
+(11 likes) Thanks for saving me hours of trying it.
+(2 likes) how useful is the model you've mentioned? I'm trying to find the one to use it locally on my laptop.
+(0 likes) available on windows?
+(0 likes) Run on Windows?
+(6 likes) Was waiting for someone to develop this. Hopefully it gets smarter quickly. Skydive is great but usage limits are ridiculous.
+(0 likes) is this safe?
+(4 likes) thank you bro for making this video. Saved me hours. Thanks :)
+(5 likes) Yeah it sucks right now. Couldn't complete a single task for me.
+(0 likes) i spent 5 hours with Astra 6.3 Med building a working install - Gemma 4 26b via oMLX. This works very well. TBH i have not completed the voice side of this but typing commands works very well. I ask to see the demo video for this repo and within a few seconds - Youtube was open and the correct video was playing. M2-Max 64GB
+(1 likes) can't wait to say "wake up daddy's home"
+(0 likes) Please try Mini Skydive, I had a hard time installing and configuring it to cloud AI model.
+(0 likes) Just doing my own version for voice browser navigation and app control, it works on qwen4 a3b and I have 300 ms delay maximum. Its mostly scripted scenarios and 99/ 100 short tasks are successful.
+(1 likes) So why make a video
+(0 likes) Windows when ?
+(1 likes) I tried it and i was dismayed. hahaha
